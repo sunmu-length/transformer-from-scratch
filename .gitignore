@@ -1,5 +1,7 @@
 # --- Data & experiment artifacts -------------------------------------------
-data/
+# Keep data-pipeline source files tracked; ignore downloaded/generated data.
+data/*
+!data/*.py
 *.pth
 *.pt
 *.ckpt
