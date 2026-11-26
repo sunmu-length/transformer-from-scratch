@@ -1,0 +1,33 @@
+data:
+  path: data/processed/multi30k
+  max_tokens: 4096
+  max_len: 512
+  num_workers: 0
+
+model:
+  type: gru
+  d_model: 512
+  hidden_size: 512
+  dropout: 0.1
+
+training:
+  steps: 3000
+  warmup_steps: 1000
+  label_smoothing: 0.1
+  accumulation: 2
+  grad_clip: 1.0
+  amp: true
+  eval_every: 250
+  bleu_every: 1000
+  valid_bleu_sentences: 200
+  save_every: 250
+  keep_last: 5
+  early_stop_patience: 3
+  checkpoint_dir: checkpoints/multi30k/gru
+  results_dir: results/translation/multi30k/gru
+
+decoding:
+  beam_size: 4
+  length_penalty: 0.6
+  max_len_delta: 50
+  max_len_cap: 512

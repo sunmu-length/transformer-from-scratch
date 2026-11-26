@@ -57,3 +57,38 @@ def load_checkpoint(
     if scheduler is not None and "scheduler" in checkpoint:
         scheduler.load_state_dict(checkpoint["scheduler"])
     return checkpoint
+
+
+def average_checkpoints(
+    paths: list[str | Path],
+    output_path: str | Path,
+) -> Path:
+    """Average the model weights of several trusted checkpoints."""
+    if not paths:
+        raise ValueError("average_checkpoints() requires at least one path.")
+
+    checkpoints = [
+        torch.load(path, map_location="cpu", weights_only=False)
+        for path in paths
+    ]
+    keys = checkpoints[0]["model"].keys()
+    averaged: dict[str, torch.Tensor] = {}
+    for key in keys:
+        stacked = torch.stack(
+            [checkpoint["model"][key].float() for checkpoint in checkpoints]
+        )
+        averaged[key] = stacked.mean(dim=0).to(
+            checkpoints[0]["model"][key].dtype
+        )
+
+    output = Path(output_path)
+    output.parent.mkdir(parents=True, exist_ok=True)
+    result: dict[str, Any] = {
+        "model": averaged,
+        "step": checkpoints[-1].get("step"),
+        "averaged_from": [str(path) for path in paths],
+    }
+    if "extra" in checkpoints[-1]:
+        result["extra"] = checkpoints[-1]["extra"]
+    torch.save(result, output)
+    return output

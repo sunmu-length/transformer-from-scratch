@@ -75,23 +75,50 @@ The project now includes:
 ├── data/
 │   ├── __init__.py
 │   ├── dataset.py         # Toy sequence-to-sequence dataset
-│   └── vocab.py           # Vocabulary and special tokens
+│   ├── vocab.py           # Vocabulary and special tokens
+│   ├── download.py        # IWSLT2017 / Multi30k downloads
+│   ├── text.py            # Normalization and detokenization
+│   ├── bpe.py             # Joint subword-nmt BPE wrapper
+│   └── parallel.py        # Parallel data, token batching, NPZ caches
 ├── training/
 │   ├── __init__.py
-│   ├── checkpoint.py      # Checkpoint save/restore
-│   ├── engine.py          # Train/evaluate helpers
+│   ├── checkpoint.py      # Checkpoint save/restore and averaging
+│   ├── engine.py          # Toy train/evaluate helpers
 │   ├── loss.py            # Label-smoothed cross-entropy
 │   ├── metrics.py         # Token accuracy and exact match
-│   └── scheduler.py       # Noam learning-rate schedule
+│   ├── scheduler.py       # Noam learning-rate schedule
+│   └── translation_engine.py  # AMP + accumulation translation loop
+├── baseline/
+│   └── gru_seq2seq.py     # BiGRU + Bahdanau attention baseline
+├── inference/
+│   ├── adapters.py        # Transformer/GRU decoder adapters
+│   ├── beam_search.py     # Shared beam search
+│   └── bleu.py            # Detokenization + sacreBLEU
 ├── scripts/
-│   ├── train.py           # CPU training smoke test
-│   ├── run_experiments.py # Multi-head / positional-encoding ablations
-│   └── visualize_attention.py
+│   ├── train.py           # CPU toy training smoke test
+│   ├── run_experiments.py # Toy ablations
+│   ├── visualize_attention.py
+│   ├── prepare_data.py    # Download, parse, BPE, encode
+│   ├── train_translation.py
+│   ├── evaluate_bleu.py
+│   ├── translate.py
+│   └── run_translation_experiments.py
+├── configs/
+│   ├── transformer_iwslt2017.yaml
+│   ├── transformer_multi30k.yaml
+│   ├── gru_iwslt2017.yaml
+│   └── gru_multi30k.yaml
 ├── tests/
 │   ├── test_forward.py
 │   ├── test_training.py
-│   └── test_experiments.py
-├── results/               # Generated plots and metrics
+│   ├── test_experiments.py
+│   ├── test_bpe.py
+│   ├── test_parallel_data.py
+│   ├── test_beam_search.py
+│   ├── test_gru_baseline.py
+│   ├── test_translation_engine.py
+│   └── test_bleu_eval.py
+├── results/               # Generated plots, metrics, and translations
 ├── .gitignore
 ├── LICENSE
 ├── README.md
@@ -124,7 +151,7 @@ python -m pytest -q
 Expected output:
 
 ```text
-29 passed
+46 tests collected; 46 passed on a CUDA machine, or 45 passed + 1 skipped on CPU-only
 ```
 
 Run a short 10-step training smoke test:
@@ -179,12 +206,76 @@ The last decoder layer learns the alignment needed for the reverse task. The exa
 - These numbers come from a single seed on a synthetic task. They are intended as a reproducible sanity check, not a general claim about Transformer variants.
 - BLEU is not meaningful for synthetic `w0…w31` tokens, so token accuracy and exact match are used. BLEU evaluation on a real corpus is left as future work.
 
+## Reduced Real-Translation Reproduction (Plan A)
+
+To go beyond the synthetic benchmark, the repository now includes a deliberately reduced De–En translation pipeline. This is **not** a WMT14 reproduction; it is a course-scale experiment that adds real data, beam search, sacreBLEU, and a non-Transformer baseline.
+
+### Setup
+
+- **Data:** IWSLT2017 De–En, 206,112 train / 888 valid / 8,079 test pairs
+- **Tokenization:** joint De+En BPE, 10k types, shared vocabulary
+- **Model:** base Transformer, 6+6 layers, `d_model=512`, 8 heads, `d_ff=2048`, dropout 0.1, 49.4M parameters
+- **Training:** 24,000 steps, Noam warmup 4,000, label smoothing 0.1, Adam `(0.9, 0.98, 1e-9)`, bf16, 4,096-token micro-batches, gradient accumulation 4
+- **Inference:** beam 4, GNMT length penalty 0.6, max output `min(src_len + 50, 512)`
+- **Metric:** sacreBLEU 13a on detokenized text
+
+### Results
+
+| System | Parameters | Valid BLEU | Test BLEU (1,000 sentences) | chrF |
+|---|---:|---:|---:|---:|
+| Transformer base | 49.4M | 37.18 | 31.60 | 57.10 |
+| GRU + Bahdanau attention | 12.1M | 32.11 | 26.96 | 53.88 |
+
+The Transformer beats the GRU baseline by **4.64 test BLEU** (31.60 vs 26.96) and **5.07 validation BLEU** (37.18 vs 32.11), while having about 4× more parameters. The Transformer uses averaging of the last five checkpoints; its best validation BLEU was 37.43 at step 20,000. Training took about 1.83 h for the Transformer and 2.13 h for the GRU on the RTX 5060 Laptop.
+
+![IWSLT2017 Transformer vs GRU test BLEU](results/translation/iwslt2017/bleu_comparison.png)
+
+The sacreBLEU signature for the reported test number is:
+
+```text
+nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0
+```
+
+The test number is computed on the first 1,000 sentences of the 8,079-sentence test split to keep the CPU/GPU budget reasonable. IWSLT2017 is a TED-domain corpus; these BLEU values are **not comparable** to the paper's WMT14 EN-DE 27.3/28.4 results.
+
+### Reproduction Commands
+
+```bash
+# Download, parse, train joint BPE, and cache encoded splits.
+python scripts/prepare_data.py --dataset iwslt2017 --bpe-size 10000
+
+# Train the base Transformer.
+python scripts/train_translation.py \
+  --config configs/transformer_iwslt2017.yaml --seed 42 --device cuda
+
+# Evaluate on the test split.
+python scripts/evaluate_bleu.py \
+  --config configs/transformer_iwslt2017.yaml \
+  --checkpoint checkpoints/iwslt2017/transformer/seed42/avg.pt \
+  --split test --max-sentences 1000 \
+  --output results/translation/iwslt2017/transformer/seed42/test_avg \
+  --device cuda
+
+# Train the GRU baseline.
+python scripts/train_translation.py \
+  --config configs/gru_iwslt2017.yaml --seed 42 --device cuda
+```
+
+### Plan A Limitations
+
+- Only one IWSLT seed has been run so far; the planned 3-seed mean ± std is still pending.
+- Test BLEU uses a 1,000-sentence subset, not the full 8,079-sentence test split.
+- The GRU baseline has fewer parameters (12.1M vs 49.4M); it is a matched-recipe baseline, not a parameter-matched one.
+- Beam search recomputes decoder prefixes instead of using a KV cache; results are correct but slower.
+- No WMT14, big model, full Table 3, or constituency parsing is included.
+
 ## Roadmap
 
 - [x] **Week 1** — Multi-Head Attention and positional encoding
 - [x] **Week 2** — Encoder, Decoder, and the full-model forward pass
 - [x] **Week 3** — Training pipeline, data loader, loss, and Noam scheduler
 - [x] **Week 4** — Ablation experiments, results, and documentation
+- [x] **Plan A** — IWSLT2017 De–En reduced reproduction with sacreBLEU and a GRU baseline
 
 ## References
 

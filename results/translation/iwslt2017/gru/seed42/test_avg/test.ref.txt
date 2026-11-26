@@ -1,0 +1,1000 @@
+Several years ago here at TED, Peter Skillman introduced a design challenge called the marshmallow challenge.
+And the idea's pretty simple: Teams of four have to build the tallest free-standing structure out of 20 sticks of spaghetti, one yard of tape, one yard of string and a marshmallow.
+The marshmallow has to be on top.
+And, though it seems really simple, it's actually pretty hard because it forces people to collaborate very quickly.
+And so, I thought this was an interesting idea, and I incorporated it into a design workshop.
+And it was a huge success.
+And since then, I've conducted about 70 design workshops across the world with students and designers and architects, even the CTOs of the Fortune 50, and there's something about this exercise that reveals very deep lessons about the nature of collaboration, and I'd like to share some of them with you.
+So, normally, most people begin by orienting themselves to the task.
+They talk about it, they figure out what it's going to look like, they jockey for power.
+Then they spend some time planning, organizing, they sketch and they lay out spaghetti.
+They spend the majority of their time assembling the sticks into ever-growing structures.
+And then finally, just as they're running out of time, someone takes out the marshmallow, and then they gingerly put it on top, and then they stand back, and -- ta-da! -- they admire their work.
+But what really happens, most of the time, is that the "ta-da" turns into an "uh-oh," because the weight of the marshmallow causes the entire structure to buckle and to collapse.
+So there are a number of people who have a lot more "uh-oh" moments than others, and among the worst are recent graduates of business school.
+They lie, they cheat, they get distracted and they produce really lame structures.
+And of course there are teams that have a lot more "ta-da" structures, and among the best are recent graduates of kindergarten.
+And it's pretty amazing.
+As Peter tells us, not only do they produce the tallest structures, but they're the most interesting structures of them all.
+So the question you want to ask is: How come? Why? What is it about them?
+And Peter likes to say that none of the kids spend any time trying to be CEO of Spaghetti, Inc. Right?
+They don't spend time jockeying for power.
+But there's another reason as well.
+And the reason is that business students are trained to find the single right plan, right?
+And then they execute on it.
+And then what happens is, when they put the marshmallow on the top, they run out of time and what happens?
+It's a crisis.
+Sound familiar? Right.
+What kindergarteners do differently is that they start with the marshmallow, and they build prototypes, successive prototypes, always keeping the marshmallow on top, so they have multiple times to fix when they build prototypes along the way.
+Designers recognize this type of collaboration as the essence of the iterative process.
+And with each version, kids get instant feedback about what works and what doesn't work.
+So the capacity to play in prototype is really essential, but let's look at how different teams perform.
+So the average for most people is around 20 inches; business schools students, about half of that; lawyers, a little better, but not much better than that, kindergarteners, better than most adults.
+Who does the very best?
+Architects and engineers, thankfully.
+Thirty-nine inches is the tallest structure I've seen.
+And why is it? Because they understand triangles and self-reinforcing geometrical patterns are the key to building stable structures.
+So CEOs, a little bit better than average, but here's where it gets interesting.
+If you put you put an executive admin. on the team, they get significantly better.
+It's incredible. You know, you look around, you go, "Oh, that team's going to win."
+You can just tell beforehand. And why is that?
+Because they have special skills of facilitation.
+They manage the process, they understand the process.
+And any team who manages and pays close attention to work will significantly improve the team's performance.
+Specialized skills and facilitation skills are the combination that leads to strong success.
+If you have 10 teams that typically perform, you'll get maybe six or so that have standing structures.
+And I tried something interesting.
+I thought, let's up the ante, once.
+So I offered a 10,000 dollar prize of software to the winning team.
+So what do you think happened to these design students?
+What was the result?
+Here's what happened: Not one team had a standing structure.
+If anyone had built, say, a one inch structure, they would have taken home the prize.
+So, isn't that interesting? That high stakes have a strong impact.
+We did the exercise again with the same students.
+What do you think happened then?
+So now they understand the value of prototyping.
+So the same team went from being the very worst to being among the very best.
+They produced the tallest structures in the least amount of time.
+So there's deep lessons for us about the nature of incentives and success.
+So, you might ask: Why would anyone actually spend time writing a marshmallow challenge?
+And the reason is, I help create digital tools and processes to help teams build cars and video games and visual effects.
+And what the marshmallow challenge does is it helps them identify the hidden assumptions.
+Because, frankly, every project has its own marshmallow, doesn't it?
+The challenge provides a shared experience, a common language, a common stance to build the right prototype.
+And so, this is the value of the experience, of this so simple exercise.
+And those of you who are interested may want to go to MarshmallowChallenge.com.
+It's a blog that you can look at how to build the marshmallows.
+There's step-by-step instructions on this.
+There are crazy examples from around the world of how people tweak and adjust the system.
+There's world records that are on this as well.
+And the fundamental lesson, I believe, is that design truly is a contact sport.
+It demands that we bring all of our senses to the task, and that we apply the very best of our thinking, our feeling and our doing to the challenge that we have at hand.
+And sometimes, a little prototype of this experience is all that it takes to turn us from an "uh-oh" moment to a "ta-da" moment.
+And that can make a big difference.
+Thank you very much.
+Let's pretend right here we have a machine.
+A big machine, a cool, TED-ish machine, and it's a time machine.
+And everyone in this room has to get into it.
+And you can go backwards, you can go forwards; you cannot stay where you are.
+And I wonder what you'd choose, because I've been asking my friends this question a lot lately and they all want to go back.
+I don't know. They want to go back before there were automobiles or Twitter or "American Idol."
+I don't know.
+I'm convinced that there's some sort of pull to nostalgia, to wishful thinking.
+And I understand that.
+I'm not part of that crowd, I have to say.
+I don't want to go back, and it's not because I'm adventurous.
+It's because possibilities on this planet, they don't go back, they go forward.
+So I want to get in the machine, and I want to go forward.
+This is the greatest time there's ever been on this planet by any measure that you wish to choose: health, wealth, mobility, opportunity, declining rates of disease ...
+There's never been a time like this.
+My great-grandparents died, all of them, by the time they were 60.
+My grandparents pushed that number to 70.
+My parents are closing in on 80.
+So there better be a nine at the beginning of my death number.
+But it's not even about people like us, because this is a bigger deal than that.
+A kid born in New Delhi today can expect to live as long as the richest man in the world did 100 years ago.
+Think about that, it's an incredible fact.
+And why is it true?
+Smallpox. Smallpox killed billions of people on this planet.
+It reshaped the demography of the globe in a way that no war ever has.
+It's gone. It's vanished.
+We vanquished it. Puff.
+In the rich world, diseases that threatened millions of us just a generation ago no longer exist, hardly.
+Diphtheria, rubella, polio ...
+does anyone even know what those things are?
+Vaccines, modern medicine, our ability to feed billions of people, those are triumphs of the scientific method.
+And to my mind, the scientific method -- trying stuff out, seeing if it works, changing it when it doesn't -- is one of the great accomplishments of humanity.
+So that's the good news.
+Unfortunately, that's all the good news because there are some other problems, and they've been mentioned many times.
+And one of them is that despite all our accomplishments, a billion people go to bed hungry in this world every day.
+That number's rising, and it's rising really rapidly, and it's disgraceful.
+And not only that, we've used our imagination to thoroughly trash this globe.
+Potable water, arable land, rainforests, oil, gas: they're going away, and they're going away soon, and unless we innovate our way out of this mess, we're going away too.
+So the question is: Can we do that? And I think we can.
+I think it's clear that we can make food that will feed billions of people without raping the land that they live on.
+I think we can power this world with energy that doesn't also destroy it.
+I really do believe that, and, no, it ain't wishful thinking.
+But here's the thing that keeps me up at night -- one of the things that keeps me up at night: We've never needed progress in science more than we need it right now. Never.
+And we've also never been in a position to deploy it properly in the way that we can today.
+We're on the verge of amazing, amazing events in many fields, and yet I actually think we'd have to go back hundreds, 300 years, before the Enlightenment, to find a time when we battled progress, when we fought about these things more vigorously, on more fronts, than we do now.
+People wrap themselves in their beliefs, and they do it so tightly that you can't set them free.
+Not even the truth will set them free.
+And, listen, everyone's entitled to their opinion; they're even entitled to their opinion about progress.
+But you know what you're not entitled to?
+You're not entitled to your own facts. Sorry, you're not.
+And this took me awhile to figure out.
+About a decade ago, I wrote a story about vaccines for The New Yorker. A little story.
+And I was amazed to find opposition: opposition to what is, after all, the most effective public health measure in human history.
+I didn't know what to do, so I just did what I do: I wrote a story and I moved on.
+And soon after that, I wrote a story about genetically engineered food.
+Same thing, only bigger.
+People were going crazy.
+So I wrote a story about that too, and I couldn't understand why people thought this was "Frankenfoods," why they thought moving molecules around in a specific, rather than a haphazard way, was trespassing on nature's ground.
+But, you know, I do what I do. I wrote the story, I moved on.
+I mean, I'm a journalist.
+We type, we file, we go to dinner. It's fine.
+But these stories bothered me, and I couldn't figure out why, and eventually I did.
+And that's because those fanatics that were driving me crazy weren't actually fanatics at all.
+They were thoughtful people, educated people, decent people.
+They were exactly like the people in this room.
+And it just disturbed me so much.
+But then I thought, you know, let's be honest.
+We're at a point in this world where we don't have the same relationship to progress that we used to.
+We talk about it ambivalently.
+We talk about it in ironic terms with little quotes around it: "progress."
+Okay, there are reasons for that, and I think we know what those reasons are.
+We've lost faith in institutions, in authority, and sometimes in science itself, and there's no reason we shouldn't have.
+You can just say a few names and people will understand.
+Chernobyl, Bhopal, the Challenger, Vioxx, weapons of mass destruction, hanging chads.
+You know, you can choose your list.
+There are questions and problems with the people we used to believe were always right, so be skeptical.
+Ask questions, demand proof, demand evidence.
+Don't take anything for granted.
+But here's the thing: When you get proof, you need to accept the proof, and we're not that good at doing that.
+And the reason that I can say that is because we're now in an epidemic of fear like one I've never seen and hope never to see again.
+About 12 years ago, there was a story published, a horrible story, that linked the epidemic of autism to the measles, mumps and rubella vaccine shot.
+Very scary.
+Tons of studies were done to see if this was true.
+Tons of studies should have been done; it's a serious issue.
+The data came back.
+The data came back from the United States, from England, from Sweden, from Canada, and it was all the same: no correlation, no connection, none at all.
+It doesn't matter. It doesn't matter because we believe anecdotes, we believe what we see, what we think we see, what makes us feel real.
+We don't believe a bunch of documents from a government official giving us data, and I do understand that, I think we all do.
+But you know what?
+The result of that has been disastrous.
+Disastrous because here's a fact: The United States is one of the only countries in the world where the vaccine rate for measles is going down.
+That is disgraceful, and we should be ashamed of ourselves.
+It's horrible.
+What kind of a thing happened that we could do that?
+Now, I understand it. I do understand it.
+Because, did anyone have measles here?
+Has one person in this audience ever seen someone die of measles?
+Doesn't happen very much.
+Doesn't happen in this country at all, but it happened 160,000 times in the world last year.
+That's a lot of death of measles -- 20 an hour.
+But since it didn't happen here, we can put it out of our minds, and people like Jenny McCarthy can go around preaching messages of fear and illiteracy from platforms like "Oprah" and "Larry King Live."
+And they can do it because they don't link causation and correlation.
+They don't understand that these things seem the same, but they're almost never the same.
+And it's something we need to learn, and we need to learn it really soon.
+This guy was a hero, Jonas Salk.
+He took one of the worst scourges of mankind away from us.
+No fear, no agony. Polio -- puff, gone.
+That guy in the middle, not so much.
+His name is Paul Offit.
+He just developed a rotavirus vaccine with a bunch of other people.
+It'll save the lives of 400 to 500,000 kids in the developing world every year.
+Pretty good, right?
+Well, it's good, except that Paul goes around talking about vaccines and says how valuable they are and that people ought to just stop the whining.
+And he actually says it that way.
+So, Paul's a terrorist.
+When Paul speaks in a public hearing, he can't testify without armed guards.
+He gets called at home because people like to tell him that they remember where his kids go to school.
+And why? Because Paul made a vaccine.
+I don't need to say this, but vaccines are essential.
+You take them away, disease comes back, horrible diseases. And that's happening.
+We have measles in this country now.
+And it's getting worse, and pretty soon kids are going to die of it again because it's just a numbers game.
+And they're not just going to die of measles.
+What about polio? Let's have that. Why not?
+A college classmate of mine wrote me a couple weeks ago and said she thought I was a little strident.
+No one's ever said that before.
+She wasn't going to vaccinate her kid against polio, no way.
+Fine.
+Why? Because we don't have polio. And you know what?
+We didn't have polio in this country yesterday.
+Today, I don't know, maybe a guy got on a plane in Lagos this morning, and he's flying to LAX, right now he's over Ohio.
+And he's going to land in a couple of hours, he's going to rent a car, and he's going to come to Long Beach, and he's going to attend one of these fabulous TED dinners tonight.
+And he doesn't know that he's infected with a paralytic disease, and we don't either because that's the way the world works.
+That's the planet we live on. Don't pretend it isn't.
+Now, we love to wrap ourselves in lies. We love to do it.
+Everyone take their vitamins this morning?
+Echinacea, a little antioxidant to get you going.
+I know you did because half of Americans do every day.
+They take the stuff, and they take alternative medicines, and it doesn't matter how often we find out that they're useless.
+The data says it all the time.
+They darken your urine. They almost never do more than that.
+It's okay, you want to pay 28 billion dollars for dark urine?
+I'm totally with you.
+Dark urine. Dark.
+Why do we do that? Why do we do that?
+Well, I think I understand, we hate Big Pharma.
+We hate Big Government. We don't trust the Man.
+And we shouldn't: Our health care system sucks.
+It's cruel to millions of people.
+It's absolutely astonishingly cold and soul-bending to those of us who can even afford it.
+So we run away from it, and where do we run?
+We leap into the arms of Big Placebo.
+That's fantastic. I love Big Placebo.
+But, you know, it's really a serious thing because this stuff is crap, and we spend billions of dollars on it.
+And I have all sorts of little props here.
+None of it ... ginkgo, fraud; echinacea, fraud; acai -- I don't even know what that is but we're spending billions of dollars on it -- it's fraud.
+And you know what? When I say this stuff, people scream at me, and they say, "What do you care? Let people do what they want to do.
+It makes them feel good."
+And you know what? You're wrong.
+Because I don't care if it's the secretary of HHS who's saying, "Hmm, I'm not going to take the evidence of my experts on mammograms," or some cancer quack who wants to treat his patient with coffee enemas.
+When you start down the road where belief and magic replace evidence and science, you end up in a place you don't want to be.
+You end up in Thabo Mbeki South Africa.
+He killed 400,000 of his people by insisting that beetroot, garlic and lemon oil were much more effective than the antiretroviral drugs we know can slow the course of AIDS.
+Hundreds of thousands of needless deaths in a country that has been plagued worse than any other by this disease.
+Please, don't tell me there are no consequences to these things.
+There are. There always are.
+Now, the most mindless epidemic we're in the middle of right now is this absurd battle between proponents of genetically engineered food and the organic elite.
+It's an idiotic debate. It has to stop.
+It's a debate about words, about metaphors.
+It's ideology, it's not science.
+Every single thing we eat, every grain of rice, every sprig of parsley, every Brussels sprout has been modified by man.
+You know, there weren't tangerines in the garden of Eden.
+There wasn't any cantaloupe. There weren't Christmas trees. We made it all.
+We made it over the last 11,000 years.
+And some of it worked, and some of it didn't.
+We got rid of the stuff that didn't.
+Now we can do it in a more precise way -- and there are risks, absolutely -- but we can put something like vitamin A into rice, and that stuff can help millions of people, millions of people, prolong their lives.
+You don't want to do that?
+I have to say, I don't understand it.
+We object to genetically engineered food.
+Why do we do that?
+Well, the things I constantly hear are: Too many chemicals, pesticides, hormones, monoculture, we don't want giant fields of the same thing, that's wrong.
+We don't companies patenting life.
+We don't want companies owning seeds.
+And you know what my response to all of that is?
+Yes, you're right. Let's fix it.
+It's true, we've got a huge food problem, but this isn't science.
+This has nothing to do with science.
+It's law, it's morality, it's patent stuff.
+You know science isn't a company.
+It's not a country.
+It's not even an idea; it's a process.
+It's a process, and sometimes it works and sometimes it doesn't, but the idea that we should not allow science to do its job because we're afraid, is really very deadening, and it's preventing millions of people from prospering.
+You know, in the next 50 years we're going to have to grow 70 percent more food than we do right now, 70 percent.
+This investment in Africa over the last 30 years.
+Disgraceful. Disgraceful.
+They need it, and we're not giving it to them.
+And why? Genetically engineered food.
+We don't want to encourage people to eat that rotten stuff, like cassava for instance.
+Cassava's something that half a billion people eat.
+It's kind of like a potato.
+It's just a bunch of calories. It sucks.
+It doesn't have nutrients, it doesn't have protein, and scientists are engineering all of that into it right now.
+And then people would be able to eat it and they'd be able to not go blind.
+They wouldn't starve, and you know what?
+That would be nice. It wouldn't be Chez Panisse, but it would be nice.
+And all I can say about this is: Why are we fighting it?
+I mean, let's ask ourselves: Why are we fighting it?
+Because we don't want to move genes around?
+This is about moving genes around. It's not about chemicals.
+It's not about our ridiculous passion for hormones, our insistence on having bigger food, better food, singular food.
+This isn't about Rice Krispies, this is about keeping people alive, and it's about time we started to understand what that meant.
+Because, you know something?
+If we don't, if we continue to act the way we're acting, we're guilty of something that I don't think we want to be guilty of: high-tech colonialism.
+There's no other way to describe what's going on here.
+It's selfish, it's ugly, it's beneath us, and we really have to stop it.
+So after this amazingly fun conversation, you might want to say, "So, you still want to get in this ridiculous time machine and go forward?"
+Absolutely. Absolutely, I do.
+It's stuck in the present right now, but we have an amazing opportunity.
+We can set that time machine on anything we want.
+We can move it where we want to move it, and we're going to move it where we want to move it.
+We have to have these conversations and we have to think, but when we get in the time machine and we go ahead, we're going to be happy we do.
+I know that we can, and as far as I'm concerned, that's something the world needs right now.
+Thank you.
+One day, Los Angeles Times columnist Steve Lopez was walking along the streets of downtown Los Angeles when he heard beautiful music.
+And the source was a man, an African-American man, charming, rugged, homeless, playing a violin that only had two strings.
+And I'm telling a story that many of you know, because Steve's columns became the basis for a book, which was turned into a movie, with Robert Downey Jr. acting as Steve Lopez, and Jamie Foxx as Nathaniel Anthony Ayers, the Juilliard-trained double bassist whose promising career was cut short by a tragic affliction with paranoid schizophrenia.
+Nathaniel dropped out of Juilliard, he suffered a complete breakdown, and 30 years later he was living homeless on the streets of Skid Row in downtown Los Angeles.
+I encourage all of you to read Steve's book or to watch the movie to understand not only the beautiful bond that formed between these two men, but how music helped shape that bond, and ultimately was instrumental -- if you'll pardon the pun -- in helping Nathaniel get off the streets.
+I met Mr. Ayers in 2008, two years ago, at Walt Disney Concert Hall.
+He had just heard a performance of Beethoven's First and Fourth symphonies, and came backstage and introduced himself.
+He was speaking in a very jovial and gregarious way about Yo-Yo Ma and Hillary Clinton and how the Dodgers were never going to make the World Series, all because of the treacherous first violin passage work in the last movement of Beethoven's Fourth Symphony.
+And we got talking about music, and I got an email from Steve a few days later saying that Nathaniel was interested in a violin lesson with me.
+Now, I should mention that Nathaniel refuses treatment because when he was treated it was with shock therapy and Thorazine and handcuffs, and that scar has stayed with him for his entire life.
+But as a result now, he is prone to these schizophrenic episodes, the worst of which can manifest themselves as him exploding and then disappearing for days, wandering the streets of Skid Row, exposed to its horrors, with the torment of his own mind unleashed upon him.
+And Nathaniel was in such a state of agitation when we started our first lesson at Walt Disney Concert Hall -- he had a kind of manic glint in his eyes, he was lost.
+And he was talking about invisible demons and smoke, and how someone was poisoning him in his sleep.
+And I was afraid, not for myself, but I was afraid that I was going to lose him, that he was going to sink into one of his states, and that I would ruin his relationship with the violin if I started talking about scales and arpeggios and other exciting forms of didactic violin pedagogy.
+So, I just started playing.
+And I played the first movement of the Beethoven Violin Concerto.
+And as I played, I understood that there was a profound change occurring in Nathaniel's eyes.
+It was as if he was in the grip of some invisible pharmaceutical, a chemical reaction, for which my playing the music was its catalyst.
+And Nathaniel's manic rage was transformed into understanding, a quiet curiosity and grace.
+And in a miracle, he lifted his own violin and he started playing, by ear, certain snippets of violin concertos which he then asked me to complete -- Mendelssohn, Tchaikovsky, Sibelius.
+And we started talking about music, from Bach to Beethoven and Brahms, Bruckner, all the B's, from Bartók, all the way up to Esa-Pekka Salonen.
+And I understood that he not only had an encyclopedic knowledge of music, but he related to this music at a personal level.
+He spoke about it with the kind of passion and understanding that I share with my colleagues in the Los Angeles Philharmonic.
+And through playing music and talking about music, this man had transformed from the paranoid, disturbed man that had just come from walking the streets of downtown Los Angeles to the charming, erudite, brilliant, Juilliard-trained musician.
+Music is medicine. Music changes us.
+And for Nathaniel, music is sanity.
+Because music allows him to take his thoughts and delusions and shape them through his imagination and his creativity, into reality.
+And that is an escape from his tormented state.
+And I understood that this was the very essence of art.
+This was the very reason why we made music, that we take something that exists within all of us at our very fundamental core, our emotions, and through our artistic lens, through our creativity, we're able to shape those emotions into reality.
+And the reality of that expression reaches all of us and moves us, inspires and unites us.
+And for Nathaniel, music brought him back into a fold of friends.
+The redemptive power of music brought him back into a family of musicians that understood him, that recognized his talents and respected him.
+And I will always make music with Nathaniel, whether we're at Walt Disney Concert Hall or on Skid Row, because he reminds me why I became a musician.
+Thank you.
+Bruno Giussani: Thank you. Thanks.
+Robert Gupta.
+Robert Gupta: I'm going to play something that I shamelessly stole from cellists.
+So, please forgive me.
+I'm Jane McGonigal. I'm a game designer.
+I've been making games online now for 10 years, and my goal for the next decade is to try to make it as easy to save the world in real life as it is to save the world in online games.
+Now, I have a plan for this, and it entails convincing more people, including all of you, to spend more time playing bigger and better games.
+Right now we spend three billion hours a week playing online games.
+Some of you might be thinking, "That's a lot of time to spend playing games.
+Maybe too much time, considering how many urgent problems we have to solve in the real world."
+But actually, according to my research at the Institute for the Future, actually the opposite is true.
+Three billion hours a week is not nearly enough game play to solve the world's most urgent problems.
+In fact, I believe that if we want to survive the next century on this planet, we need to increase that total dramatically.
+I've calculated the total we need at 21 billion hours of game play every week.
+So, that's probably a bit of a counter-intuitive idea, so I'll say it again, let it sink in: If we want to solve problems like hunger, poverty, climate change, global conflict, obesity, I believe that we need to aspire to play games online for at least 21 billion hours a week, by the end of the next decade.
+No. I'm serious. I am.
+Here's why.
+This picture pretty much sums up why I think games are so essential to the future survival of the human species. Truly.
+This is a portrait by photographer Phil Toledano.
+He wanted to capture the emotion of gaming, so he set up a camera in front of gamers while they were playing.
+And this is a classic gaming emotion.
+Now, if you're not a gamer, you might miss some of the nuance in this photo.
+You probably see the sense of urgency, a little bit of fear, but intense concentration, deep, deep focus on tackling a really difficult problem.
+If you are a gamer, you will notice a few nuances here: the crinkle of the eyes up, and around the mouth is a sign of optimism, and the eyebrows up is surprise.
+This is a gamer who's on the verge of something called an "epic win."
+Oh, you've heard of that.
+OK, good, so we have some gamers among us.
+An epic win is an outcome that is so extraordinarily positive, you had no idea it was even possible until you achieved it.
+It was almost beyond the threshold of imagination, and when you get there, you're shocked to discover what you're truly capable of.
+That's an epic win.
+This is a gamer on the verge of an epic win.
+And this is the face that we need to see on millions of problem-solvers all over the world as we try to tackle the obstacles of the next century -- the face of someone who, against all odds, is on the verge of an epic win.
+Now, unfortunately this is more of the face that we see in everyday life now as we try to tackle urgent problems.
+This is what I call the "I'm Not Good At Life" face.
+This is actually me making it. Can you see? Yes. Good.
+This is me making the "I'm Not Good At Life" face.
+This is a piece of graffiti in my old neighborhood in Berkeley, California, where I did my PhD on why we're better in games than we are in real life.
+And this is a problem that a lot of gamers have.
+We feel that we are not as good in reality as we are in games.
+I don't mean just good as in successful, although that's part of it.
+We do achieve more in game worlds.
+But I also mean good as in motivated to do something that matters -- inspired to collaborate and to cooperate.
+And when we're in game worlds, I believe that many of us become the best version of ourselves -- the most likely to help at a moment's notice, the most likely to stick with a problem as long at it takes, to get up after failure and try again.
+And in real life, when we face failure, when we confront obstacles, we often don't feel that way.
+We feel overcome, we feel overwhelmed, we feel anxious, maybe depressed, frustrated or cynical.
+We never have those feelings when we're playing games, they just don't exist in games.
+So that's what I wanted to study when I was a graduate student.
+What about games makes it impossible to feel that we can't achieve everything?
+How can we take those feelings from games and apply them to real-world work?
+So I looked at games like World of Warcraft, which is really the ideal collaborative problem-solving environment.
+And I started to notice a few things that make epic wins so possible in online worlds.
+The first thing is whenever you show up in one of these online games, especially in World of Warcraft, there are lots and lots of different characters who are willing to trust you with a world-saving mission, right away.
+But not just any mission, it's a mission that is perfectly matched with your current level in the game.
+Right? So you can do it.
+They never give you a challenge you can't achieve.
+But it is on the verge of what you're capable of, so you have to try hard.
+But there's no unemployment in World of Warcraft; no sitting around, wringing your hands -- there's always something specific and important to be done.
+There are also tons of collaborators.
+Everywhere you go, hundreds of thousands of people ready to work with you to achieve your epic mission.
+That's not something we have in real life that easily, this sense that at our fingertips are tons of collaborators.
+And there's this epic story, this inspiring story of why we're there, and what we're doing, and we get all this positive feedback.
+You guys have heard of leveling up, +1 strength, +1 intelligence.
+We don't get that kind of constant feedback in real life.
+When I get off this stage, I'm not going to have +1 speaking, and +1 crazy idea, +20 crazy idea.
+I don't get that feedback in real life.
+Now, the problem with collaborative online environments like World of Warcraft is that it's so satisfying to be on the verge of an epic win all the time, we decide to spend all our time in these game worlds.
+It's just better than reality.
+So, so far, collectively all the World of Warcraft gamers have spent 5.93 million years solving the virtual problems of Azeroth.
+Now, that's not necessarily a bad thing.
+It might sound like it's a bad thing.
+But to put that in context: 5.93 million years ago was when our earliest primate human ancestors stood up.
+That was the first upright primate.
+So when we talk about how much time we're currently investing in playing games, the only way it makes sense to even think about it is to talk about time at the magnitude of human evolution, which is an extraordinary thing.
+But it's also apt, because it turns out that by spending all this time playing games, we're actually changing what we are capable of as human beings.
+We're evolving to be a more collaborative and hearty species.
+This is true. I believe this.
+So, consider this really interesting statistic; it was recently published by a researcher at Carnegie Mellon University: The average young person today in a country with a strong gamer culture will have spent 10,000 hours playing online games by the age of 21.
+Now 10,000 hours is a really interesting number for two reasons.
+First of all, for children in the United States, 10,080 hours is the exact amount of time you will spend in school, from fifth grade to high school graduation, if you have perfect attendance.
+So, we have an entire parallel track of education going on, where young people are learning as much about what it takes to be a good gamer as they're learning about everything else in school.
+Some of you have probably read Malcolm Gladwell's new book "Outliers," so you would have heard of his theory of success, the "10,000 hours" theory of success.
+It's based on this great cognitive-science research that says if we can master 10,000 hours of effortful study at anything by the age of 21, we will be virtuosos at it.
+We will be as good at whatever we do as the greatest people in the world.
+And so, now what we're looking at is an entire generation of young people who are virtuoso gamers.
+So, the big question is, "What exactly are gamers getting so good at?"
+Because if we could figure that out, we would have a virtually unprecedented human resource on our hands.
+This is how many people we now have in the world who spend at least an hour a day playing online games.
+These are our virtuoso gamers, 500 million people who are extraordinarily good at something.
+And in the next decade, we're going to have another billion gamers who are extraordinarily good at whatever that is.
+If you don't know it already, this is coming.
+The game industry is developing consoles that are low-energy and that work with the wireless phone networks instead of broadband Internet, so that gamers all over the world, particularly in India, China, Brazil, can get online.
+They expect one billion more gamers in the next decade.
+It will bring us up to 1.5 billion gamers.
+So I've started to think about what these games are making us virtuosos at.
+Here are the four things I came up with. The first is urgent optimism.
+OK, think of this as extreme self-motivation.
+Urgent optimism is the desire to act immediately to tackle an obstacle, combined with the belief that we have a reasonable hope of success.
+Gamers always believe that an epic win is possible, and that it's always worth trying, and trying now.
+Gamers don't sit around.
+Gamers are virtuosos at weaving a tight social fabric.
+There's a lot of interesting research that shows we like people better after we play a game with them, even if they've beaten us badly.
+And the reason is, it takes a lot of trust to play a game with someone.
+We trust that they will spend their time with us, that they will play by the same rules, value the same goal, stay with the game until it's over.
+And so, playing a game together actually builds up bonds and trust and cooperation.
+And we actually build stronger social relationships as a result.
+Blissful productivity. I love it.
+You know, there's a reason why the average World of Warcraft gamer plays for 22 hours a week -- kind of a half-time job.
+It's because we know, when we're playing a game, that we're actually happier working hard than we are relaxing, or hanging out.
+We know that we are optimized as human beings, to do hard and meaningful work.
+And gamers are willing to work hard all the time, if they're given the right work.
+Finally: epic meaning.
+Gamers love to be attached to awe-inspiring missions to human planetary-scale stories.
+So, just one bit of trivia that helps put that into perspective: So, you all know Wikipedia, biggest wiki in the world.
+Second biggest wiki in the world, with nearly 80,000 articles, is the World of Warcraft wiki.
+Five million people use it every month.
+They have compiled more information about World of Warcraft on the Internet than any other topic covered on any other wiki in the world.
+They are building an epic story.
+They are building an epic knowledge resource about the World of Warcraft.
+Okay, so these are four superpowers that add up to one thing: Gamers are super-empowered hopeful individuals.
+These are people who believe that they are individually capable of changing the world.
+And the only problem is, they believe that they are capable of changing virtual worlds and not the real world.
+That's the problem that I'm trying to solve.
+There's an economist named Edward Castronova.
+His work is brilliant.
+He looks at why people are investing so much time and energy and money in online worlds.
+And he says, "We're witnessing what amounts to no less than a mass exodus to virtual worlds and online game environments."
+And he's an economist, so he's rational.
+And he says -- Not like me, I'm a game designer; I'm exuberant.
+But he says that this makes perfect sense, because gamers can achieve more in online worlds than they can in real life.
+They can have stronger social relationships in games than they can have in real life; they get better feedback and feel more rewarded in games than they do in real life.
+So he says, for now it makes perfect sense for gamers to spend more time in virtual worlds than the real world.
+Now, I also agree that that is rational, for now.
+But it is not, by any means, an optimal situation.
+We have to start making the real world work more like a game.
+I take my inspiration from something that happened 2,500 years ago.
+These are ancient dice, made out of sheep's knuckles.
+Before we had awesome game controllers, we had sheep's knuckles.
+And these represent the first game equipment designed by human beings, and if you're familiar with the work of the ancient Greek historian Herodotus, you might know this history, which is the history of who invented games and why.
+Herodotus says that games, particularly dice games, were invented in the kingdom of Lydia, during a time of famine.
+Apparently, there was such a severe famine that the king of Lydia decided they had to do something crazy.
+People were suffering. People were fighting.
+It was an extreme situation, they needed an extreme solution.
+So, according to Herodotus, they invented dice games, and they set up a kingdom-wide policy: On one day, everybody would eat, and on the next day, everybody would play games.
+And they would be so immersed in playing the dice games, because games are so engaging, and immerse us in such satisfying, blissful productivity, they would ignore the fact that they had no food to eat.
+And then on the next day, they would play games; and on the next day, they would eat.
+And according to Herodotus, they passed 18 years this way, surviving through a famine, by eating on one day, and playing games on the next.
+Now, this is exactly, I think, how we're using games today.
+We're using games to escape real-world suffering -- we're using games to get away from everything that's broken in the real environment, everything that's not satisfying about real life, and we're getting what we need from games.
+But it doesn't have to end there.
+This is really exciting.
+According to Herodotus, after 18 years the famine wasn't getting better, so the king decided they would play one final dice game.
+They divided the entire kingdom in half.
+They played one dice game, and the winners of that game got to go on an epic adventure.
+They would leave Lydia, and they would go out in search of a new place to live, leaving behind just enough people to survive on the resources that were available, and hopefully to take their civilization somewhere else where they could thrive.
+Now, this sounds crazy, right?
+But recently, DNA evidence has shown that the Etruscans, who then led to the Roman Empire, actually share the same DNA as the ancient Lydians.
+And so, recently, scientists have suggested that Herodotus' crazy story is actually true.
+And geologists have found evidence of a global cooling that lasted for nearly 20 years, that could have explained the famine.
+So this crazy story might be true.
+They might have actually saved their culture by playing games, escaping to games for 18 years, and then been so inspired, and knew so much about how to come together with games, that they actually saved the entire civilization that way.
+Okay, we can do that.
+We've been playing Warcraft since 1994.
+That was the first real-time strategy game from the World of Warcraft series.
+That was 16 years ago.
+They played dice games for 18 years, we've been playing Warcraft for 16 years.
+I say we are ready for our own epic game.
+Now, they had half the civilization go off in search of a new world, so that's where I get my 21 billion hours a week of game-play from.
+Let's get half of us to agree to spend an hour a day playing games, until we solve real-world problems.
+Now, I know you're asking, "How are we going to solve real-world problems in games?"
+Well, that's what I've devoted my work to over the past few years, at the Institute for the Future.
+We have this banner in our offices in Palo Alto, and it expresses our view of how we should try to relate to the future.
+We do not want to try to predict the future.
+What we want to do is make the future.
+We want to imagine the best-case scenario outcome, and then we want to empower people to make that outcome a reality.
+We want to imagine epic wins, and then give people the means to achieve the epic win.
+I'm just going to very briefly show you three games that I've made that are an attempt to give people the means to create epic wins in their own futures.
+This is World Without Oil.
+We made this game in 2007.
+This is an online game in which you try to survive an oil shortage.
+The oil shortage is fictional, but we put enough online content out there for you to believe that it's real, and to live your real life as if we've run out of oil. So when you come to the game, you sign up, tell us where you live, and then we give you real-time news videos, data feeds that show you exactly how much oil costs, what's not available, how food supply is being affected,
+how transportation is being affected, if schools are closed, if there's rioting, and you have to figure out how you would live your real life as if this were true. And then we ask you to blog about it, to post videos, to post photos.
+We piloted this game with 1,700 players in 2007, and we've tracked them for the three years since.
+And I can tell you that this is a transformative experience.
+Nobody wants to change how they live, just because it's good for the world, or because we're supposed to.
+But if you immerse them in an epic adventure and tell them, "We've run out of oil.
+This is an amazing story and adventure for you to go on.
+Challenge yourself to see how you would survive," most of our players have kept up the habits that they learned in this game.
+So for the next world-saving game, we decided to aim higher -- bigger problem than just peak oil.
+We did a game called Superstruct at the Institute for the Future.
+And the premise was, a supercomputer has calculated that humans have only 23 years left on the planet.
+This supercomputer was called the Global Extinction Awareness System, of course.
+We asked people to come online -- almost like a Jerry Bruckheimer movie.
+You know Jerry Bruckheimer movies, you form a dream team -- you've got the astronaut, the scientist, the ex-convict, and they all have something to do to save the world.
+But in our game, instead of just having five people on the dream team, we said, "Everybody's on the dream team, and it's your job to invent the future of energy, the future of food, the future of health, the future of security and the future of the social safety net."
+We had 8,000 people play that game for eight weeks.
+They came up with 500 insanely creative solutions that you can go online, Google "Superstruct," and see.
+So, finally, the last game, we're launching it March 3rd. This is a game done with the World Bank Institute.
+If you complete the game, you will be certified by the World Bank Institute as a Social Innovator, class of 2010.
+Working with universities all over sub-Saharan Africa, and we are inviting them to learn social innovation skills.
+We've got a graphic novel, we've got leveling up in skills like local insight, knowledge networking, sustainability, vision and resourcefulness.
+I would like to invite all of you to please share this game with young people, anywhere in the world, particularly in developing areas, who might benefit from coming together to try to start to imagine their own social enterprises to save the world.
+So, I'm going to wrap up now.
+I want to ask a question.
+What do you think happens next?
+We've got all these amazing gamers, we've got these games that are kind of pilots of what we might do, but none of them have saved the real world yet.
+Well I hope you will agree with me that gamers are a human resource that we can use to do real-world work, that games are a powerful platform for change.
+We have all these amazing superpowers: blissful productivity, the ability to weave a tight social fabric, this feeling of urgent optimism and the desire for epic meaning.
+I really hope that we can come together to play games that matter, to survive on this planet for another century.
+That's my hope, that you will join me in making and playing games like this.
+When I look forward to the next decade, I know two things for sure: that we can make any future we can imagine, and we can play any games we want, so I say: Let the world-changing games begin.
+Thank you.
+For some time I have been interested in the placebo effect, which might seem like an odd thing for a magician to be interested in, unless you think of it in the terms that I do, which is, "Something fake is believed in enough by somebody that it becomes something real."
+In other words, sugar pills have a measurable effect in certain kinds of studies, the placebo effect, just because the person thinks that what's happening to them is a pharmaceutical or some sort of a -- for pain management, for example, if they believe it enough there is a measurable effect in the body called the placebo effect.
+Something fake becomes something real because of someone's perception of it.
+In order for us to understand each other, I want to start by showing you a rudimentary, very simple magic trick.
+And I'm going to show you how it works. This is a trick that's been in every children's magic book since at least the 1950s.
+I learned it myself from Cub Scout Magic in the 1970s.
+I'll do it for you, and then I'll explain it.
+And then I'll explain why I explained it.
+So, here's what happens.
+The knife, which you can examine; my hand, which you could examine.
+I'm just going to hold the knife in my fist like this.
+I'll get my sleeve back.
+And to make sure nothing goes up or down my sleeve I'm just going to squeeze my wrist right here.
+That way you can see that at no time can anything travel, as long as I'm squeezing there nothing can go up or down my sleeve.
+And the object of this is quite simple.
+I'm going to open my hand, and hopefully, if all is well, my pure animal magnetism will hold the knife.
+In fact it's held so tightly in place that I can shake it, and the knife does not come off.
+Nothing goes up or down my sleeve, no trickery. And you can examine everything.
+Ta-da!
+So, this is a trick that I often teach to young children that are interested in magic, because you can learn a great deal about deception by studying this very -- even though it's a very simple trick methodologically.
+Probably many of you in the room know this trick.
+What happens is this.
+I hold the knife in my hand.
+I say I'm going to grab hold of my wrist to make sure nothing goes up or down my sleeve, that is a lie.
+The reason I'm holding onto my wrist is because that's actually the secret of the illusion.
+In a moment when my hand moves from facing you to being away from you, this finger right here, my index finger is just going to shift from where it is, to a position pointing out like this.
+Nice one.
+Someone who didn't have a childhood is out there.
+So, it goes like this, from here, right.
+And as I move around my finger shifts.
+And we could talk about why this is deceptive, why you don't notice there are only three fingers down here, because the mind, and the way it processes information, it doesn't count, one, two, three. It groups them.
+But that's not really what this is about. Right? And then I open my hand up.
+Obviously it's clinging there, not by animal magnetism, but by chicanery, my index finger being there.
+And then when I close my finger, same thing, as I move back, this motion kind of covers the moving back of my finger.
+I take this hand away. You give the knife out.
+There is a trick you can do for your friends and neighbors. Thanks.
+Now, what does that have to do with the placebo effect?
+I read a study a year or so ago that really blew my mind wide open.
+I'm not a doctor or a researcher, so this, to me, was an astonishing thing.
+It turns out that if you administer a placebo in the form of a white pill, that's like aspirin shaped -- it's just a round white pill -- it has some certain measurable effect.
+But if you change the form that you give the placebo in, like you make a smaller pill, and color it blue, and stamp a letter into it, it is actually measurably more effective.
+Even though neither one of these things has any pharmaceutical -- they're sugar pills.
+But a white pill is not as good as a blue pill.
+What? That really flipped me out.
+Turns out though, that that's not even where it stops.
+If you have capsules, they're more effective than tablets in any form.
+A colored capsule, that's yellow on one end and red on the other is better than a white capsule.
+Dosage has something to do with this.
+One pill twice a day is not as good at three pills -- I don't remember the statistic now. Sorry.
+But the point is ...
+... these dosages have something to do with it.
+And the form has something to do with it.
+And if you want the ultimate in placebo, you've go to the needle.
+Right? A syringe with some inert -- a couple CCs of some inert something, and you inject this into a patient ...
+Well this is such a powerful image in their mind, it's so much stronger than the white pill.
+It's a really, this graph, well I'll show it to you some other time when we have slides.
+The point is the white pill is not as good as the blue pill is not as good as the capsule is not as good as the needle.
+And none of it has any real pharmaceutical quality, it's only your belief that makes it real in your body and makes a stronger effect.
+I wanted to see if I could take that idea and apply it to a magic trick.
+And take something that is obviously a fake trick and make it seem real.
+And we know from that study that when you want reality, you go to the needle.
+This is a seven-inch hatpin. It's very, very sharp, and I'm going to just sterilize it a tiny bit.
+This is really my flesh. This is not Damian's special-grown flesh.
+That's my skin right there. This is not a Hollywood special effect.
+I'm going to pierce my skin and run this needle through to the other side.
+If you're queasy -- if you faint easily -- I was doing this for some friends in the hotel room last night, and some people that I didn't know, and one woman almost passed out.
+So, I suggest if you get queasy easy that you look away for about the next 30 -- in fact, you know what, I'll do the first bad part behind it.
+You'll get to see, you can look away too if you'd like to.
+So, here is what happens, right here, the beginning of my flesh at the lower part of my arm I just make a little pierce.
+I'm sorry, man. Am I freaking you out?
+OK, and then just through my skin a tiny bit, and then out the other side like this.
+Now, essentially we're in the same position we were in with the knife trick.
+Sort of.
+But you can't count my fingers right now can you?
+So, let me show them to you. That's one, two three, four, five.
+Yes, well...
+I know what people think when they see this.
+They go, "Well, he's certainly not dumb enough to stab himself through the skin to entertain us for a few minutes.
+So, let me give you a little peek.
+How's that look out there? Pretty good.
+Yeah, I know. And the people in the back go, "OK, I didn't really see that."
+People in the satellite room are starting to move in now.
+Let me give you good close look at this.
+That really is my skin. That is not a Hollywood special effect.
+That's my flesh, and I can twist that around.
+I'm sorry. If you're getting queasy, look away, don't look at the thing.
+People in the back or people on video years from now watching this will go, "Well yeah, that looks kind of neat in some sort of effect there, but if it were real he would be -- see there's a hole there and a hole there, if it were real he would be bleeding.
+Well let me work up some blood for you.
+Yes, there it is.
+Normally now, I would take the needle out.
+I would clean off my arm, and I would show you that there are no wounds.
+But I think in this context and with the idea of taking something fake and making it into something real, I'm just going to leave it there, and walk off the stage.
+I will be seeing you several times over the next few days.
+I hope you're looking forward to that. Thank you very much.
+So, I've known a lot of fish in my life.
+I've loved only two.
+That first one, it was more like a passionate affair.
+It was a beautiful fish: flavorful, textured, meaty, a bestseller on the menu.
+What a fish.
+Even better, it was farm-raised to the supposed highest standards of sustainability.
+So you could feel good about selling it.
+I was in a relationship with this beauty for several months.
+One day, the head of the company called and asked if I'd speak at an event about the farm's sustainability.
+"Absolutely," I said.
+Here was a company trying to solve what's become this unimaginable problem for us chefs: How do we keep fish on our menus?
+For the past 50 years, we've been fishing the seas like we clear-cut forests.
+It's hard to overstate the destruction.
+Ninety percent of large fish, the ones we love -- the tunas, the halibuts, the salmons, swordfish -- they've collapsed.
+There's almost nothing left.
+So, for better or for worse, aquaculture, fish farming, is going to be a part of our future.
+A lot of arguments against it: Fish farms pollute -- most of them do anyway -- and they're inefficient. Take tuna, a major drawback.
+It's got a feed conversion ratio of 15 to one.
+That means it takes fifteen pounds of wild fish to get you one pound of farm tuna.
+Not very sustainable.
+It doesn't taste very good either.
+So here, finally, was a company trying to do it right.
+I wanted to support them.
+The day before the event, I called the head of P.R. for the company.
+Let's call him Don.
+"Don," I said, "just to get the facts straight, you guys are famous for farming so far out to sea, you don't pollute."
+"That's right," he said. "We're so far out, the waste from our fish gets distributed, not concentrated."
+And then he added, "We're basically a world unto ourselves.
+That feed conversion ratio? 2.5 to one," he said.
+"Best in the business."
+2.5 to one, great.
+"2.5 what? What are you feeding?"
+"Sustainable proteins," he said.
+"Great," I said. Got off the phone.
+And that night, I was lying in bed, and I thought: What the hell is a sustainable protein?
+So the next day, just before the event, I called Don.
+I said, "Don, what are some examples of sustainable proteins?"
+He said he didn't know. He would ask around.
+Well, I got on the phone with a few people in the company; no one could give me a straight answer until finally, I got on the phone with the head biologist.
+Let's call him Don too.
+"Don," I said, "what are some examples of sustainable proteins?"
+Well, he mentioned some algaes and some fish meals, and then he said chicken pellets.
+I said, "Chicken pellets?"
+He said, "Yeah, feathers, skin, bone meal, scraps, dried and processed into feed."
+I said, "What percentage of your feed is chicken?"
+Thinking, you know, two percent.
+"Well, it's about 30 percent," he said.
+I said, "Don, what's sustainable about feeding chicken to fish?"
+There was a long pause on the line, and he said, "There's just too much chicken in the world."
+I fell out of love with this fish.
+No, not because I'm some self-righteous, goody-two shoes foodie.
+I actually am.
+No, I actually fell out of love with this fish because, I swear to God, after that conversation, the fish tasted like chicken.
+This second fish, it's a different kind of love story.
+It's the romantic kind, the kind where the more you get to know your fish, you love the fish.
+I first ate it at a restaurant in southern Spain.
+A journalist friend had been talking about this fish for a long time.
+She kind of set us up.
+It came to the table a bright, almost shimmering, white color.
+The chef had overcooked it.
+Like twice over.
+Amazingly, it was still delicious.
+Who can make a fish taste good after it's been overcooked?
+I can't, but this guy can.
+Let's call him Miguel -- actually his name is Miguel.
+And no, he didn't cook the fish, and he's not a chef, at least in the way that you and I understand it.
+He's a biologist at Veta La Palma.
+It's a fish farm in the southwestern corner of Spain.
+It's at the tip of the Guadalquivir river.
+Until the 1980s, the farm was in the hands of the Argentinians.
+They raised beef cattle on what was essentially wetlands.
+They did it by draining the land.
+They built this intricate series of canals, and they pushed water off the land and out into the river.
+Well, they couldn't make it work, not economically.
+And ecologically, it was a disaster.
+It killed like 90 percent of the birds, which, for this place, is a lot of birds.
+And so in 1982, a Spanish company with an environmental conscience purchased the land.
+What did they do?
+They reversed the flow of water.
+They literally flipped the switch.
+Instead of pushing water out, they used the channels to pull water back in.
+They flooded the canals.
+They created a 27,000-acre fish farm -- bass, mullet, shrimp, eel -- and in the process, Miguel and this company completely reversed the ecological destruction.
+The farm's incredible.
+I mean, you've never seen anything like this.
+You stare out at a horizon that is a million miles away, and all you see are flooded canals and this thick, rich marshland.
+I was there not long ago with Miguel.
+He's an amazing guy, like three parts Charles Darwin and one part Crocodile Dundee.
+Okay? There we are slogging through the wetlands, and I'm panting and sweating, got mud up to my knees, and Miguel's calmly conducting a biology lecture.
+Here, he's pointing out a rare Black-shouldered Kite.
+Now, he's mentioning the mineral needs of phytoplankton.
+And here, here he sees a grouping pattern that reminds him of the Tanzanian Giraffe.
+It turns out, Miguel spent the better part of his career in the Mikumi National Park in Africa.
+I asked him how he became such an expert on fish.
+He said, "Fish? I didn't know anything about fish.
+I'm an expert in relationships."
+And then he's off, launching into more talk about rare birds and algaes and strange aquatic plants.
+And don't get me wrong, that was really fascinating, you know, the biotic community unplugged, kind of thing.
+It's great, but I was in love.
+And my head was swooning over that overcooked piece of delicious fish I had the night before.
+So I interrupted him. I said, "Miguel, what makes your fish taste so good?"
+He pointed at the algae.
+"I know, dude, the algae, the phytoplankton, the relationships: It's amazing.
+But what are your fish eating?
+What's the feed conversion ratio?"
+Well, he goes on to tell me it's such a rich system that the fish are eating what they'd be eating in the wild.
+The plant biomass, the phytoplankton, the zooplankton, it's what feeds the fish.
+The system is so healthy, it's totally self-renewing.
+There is no feed.
+Ever heard of a farm that doesn't feed its animals?
+Later that day, I was driving around this property with Miguel, and I asked him, I said, "For a place that seems so natural, unlike like any farm I'd ever been at, how do you measure success?"
+At that moment, it was as if a film director called for a set change.
+And we rounded the corner and saw the most amazing sight: thousands and thousands of pink flamingos, a literal pink carpet for as far as you could see.
+"That's success," he said.
+"Look at their bellies, pink.
+They're feasting."
+Feasting? I was totally confused.
+I said, "Miguel, aren't they feasting on your fish?"
+"Yes," he said.
+"We lose 20 percent of our fish and fish eggs to birds.
+Well, last year, this property had 600,000 birds on it, more than 250 different species.
+It's become, today, the largest and one of the most important private bird sanctuaries in all of Europe."
+I said, "Miguel, isn't a thriving bird population like the last thing you want on a fish farm?"
+He shook his head, no.
+He said, "We farm extensively, not intensively.
+This is an ecological network.
+The flamingos eat the shrimp.
+The shrimp eat the phytoplankton.
+So the pinker the belly, the better the system."
+Okay, so let's review: a farm that doesn't feed its animals, and a farm that measures its success on the health of its predators.
+A fish farm, but also a bird sanctuary.
+Oh, and by the way, those flamingos, they shouldn't even be there in the first place.
+They brood in a town 150 miles away, where the soil conditions are better for building nests.
+Every morning, they fly 150 miles into the farm.
+And every evening, they fly 150 miles back.
+They do that because they're able to follow the broken white line of highway A92.
+No kidding.
+I was imagining a "March of the Penguins" thing, so I looked at Miguel.
+I said, "Miguel, do they fly 150 miles to the farm, and then do they fly 150 miles back at night?
+Do they do that for the children?"
+He looked at me like I had just quoted a Whitney Houston song.
+He said, "No; they do it because the food's better."
+I didn't mention the skin of my beloved fish, which was delicious -- and I don't like fish skin; I don't like it seared, I don't like it crispy.
+It's that acrid, tar-like flavor.
+I almost never cook with it.
+Yet, when I tasted it at that restaurant in southern Spain, it tasted not at all like fish skin.
+It tasted sweet and clean, like you were taking a bite of the ocean.
+I mentioned that to Miguel, and he nodded.
+He said, "The skin acts like a sponge.
+It's the last defense before anything enters the body.
+It evolved to soak up impurities."
+And then he added, "But our water has no impurities."
+OK. A farm that doesn't feed its fish, a farm that measures its success by the success of its predators.
+And then I realized when he says, "A farm that has no impurities," he made a big understatement, because the water that flows through that farm comes in from the Guadalquivir River.
+It's a river that carries with it all the things that rivers tend to carry these days: chemical contaminants, pesticide runoff.
+And when it works its way through the system and leaves, the water is cleaner than when it entered.
+The system is so healthy, it purifies the water.
+So, not just a farm that doesn't feed its animals, not just a farm that measures its success by the health of its predators, but a farm that's literally a water purification plant -- and not just for those fish, but for you and me as well.
+Because when that water leaves, it dumps out into the Atlantic.
+A drop in the ocean, I know, but I'll take it, and so should you, because this love story, however romantic, is also instructive.
+You might say it's a recipe for the future of good food, whether we're talking about bass or beef cattle.
+What we need now is a radically new conception of agriculture, one in which the food actually tastes good.
+But for a lot people, that's a bit too radical.
+We're not realists, us foodies; we're lovers.
+We love farmers' markets, we love small family farms, we talk about local food, we eat organic.
+And when you suggest these are the things that will ensure the future of good food, someone, somewhere stands up and says, "Hey guy, I love pink flamingos, but how are you going to feed the world?"
+How are you going to feed the world?
+Can I be honest?
+I don't love that question.
+No, not because we already produce enough calories to more than feed the world.
+One billion people will go hungry today.
+One billion -- that's more than ever before -- because of gross inequalities in distribution, not tonnage.
+Now, I don't love this question because it's determined the logic of our food system for the last 50 years.
+Feed grain to herbivores, pesticides to monocultures, chemicals to soil, chicken to fish, and all along agribusiness has simply asked, "If we're feeding more people more cheaply, how terrible could that be?"
+That's been the motivation, it's been the justification: it's been the business plan of American agriculture.
+We should call it what it is: a business in liquidation, a business that's quickly eroding ecological capital that makes that very production possible.
+That's not a business, and it isn't agriculture.
+Our breadbasket is threatened today, not because of diminishing supply, but because of diminishing resources.
+Not by the latest combine and tractor invention, but by fertile land; not by pumps, but by fresh water; not by chainsaws, but by forests; and not by fishing boats and nets, but by fish in the sea.
+Want to feed the world?
+Let's start by asking: How are we going to feed ourselves?
+Or better: How can we create conditions that enable every community to feed itself?
+To do that, don't look at the agribusiness model for the future.
+It's really old, and it's tired.
+It's high on capital, chemistry and machines, and it's never produced anything really good to eat.
+Instead, let's look to the ecological model.
+That's the one that relies on two billion years of on-the-job experience.
+Look to Miguel, farmers like Miguel.
+Farms that aren't worlds unto themselves; farms that restore instead of deplete; farms that farm extensively instead of just intensively; farmers that are not just producers, but experts in relationships.
+Because they're the ones that are experts in flavor, too.
+And if I'm going to be really honest, they're a better chef than I'll ever be.
+You know, I'm okay with that, because if that's the future of good food, it's going to be delicious.
+Thank you.
+I grew up on a steady diet of science fiction.
+In high school, I took a bus to school an hour each way every day.
+And I was always absorbed in a book, science fiction book, which took my mind to other worlds, and satisfied, in a narrative form, this insatiable sense of curiosity that I had.
+And you know, that curiosity also manifested itself in the fact that whenever I wasn't in school I was out in the woods, hiking and taking "samples" -- frogs and snakes and bugs and pond water -- and bringing it back, looking at it under the microscope.
+You know, I was a real science geek.
+But it was all about trying to understand the world, understand the limits of possibility.
+And my love of science fiction actually seemed mirrored in the world around me, because what was happening, this was in the late '60s, we were going to the moon, we were exploring the deep oceans.
+Jacques Cousteau was coming into our living rooms with his amazing specials that showed us animals and places and a wondrous world that we could never really have previously imagined.
+So, that seemed to resonate with the whole science fiction part of it.
+And I was an artist.
+I could draw. I could paint.
+And I found that because there weren't video games and this saturation of CG movies and all of this imagery in the media landscape, I had to create these images in my head.
+You know, we all did, as kids having to read a book, and through the author's description, put something on the movie screen in our heads.
+And so, my response to this was to paint, to draw alien creatures, alien worlds, robots, spaceships, all that stuff.
+I was endlessly getting busted in math class doodling behind the textbook.
+That was -- the creativity had to find its outlet somehow.
+And an interesting thing happened: The Jacques Cousteau shows actually got me very excited about the fact that there was an alien world right here on Earth.
+I might not really go to an alien world on a spaceship someday -- that seemed pretty darn unlikely.
+But that was a world I could really go to, right here on Earth, that was as rich and exotic as anything that I had imagined from reading these books.
+So, I decided I was going to become a scuba diver at the age of 15.
+And the only problem with that was that I lived in a little village in Canada, 600 miles from the nearest ocean.
+But I didn't let that daunt me.
+I pestered my father until he finally found a scuba class in Buffalo, New York, right across the border from where we live.
+And I actually got certified in a pool at a YMCA in the dead of winter in Buffalo, New York.
+And I didn't see the ocean, a real ocean, for another two years, until we moved to California.
+Since then, in the intervening 40 years, I've spent about 3,000 hours underwater, and 500 hours of that was in submersibles.
+And I've learned that that deep-ocean environment, and even the shallow oceans, are so rich with amazing life that really is beyond our imagination.
+Nature's imagination is so boundless compared to our own meager human imagination.
+I still, to this day, stand in absolute awe of what I see when I make these dives.
+And my love affair with the ocean is ongoing, and just as strong as it ever was.
+But when I chose a career as an adult, it was filmmaking.
+And that seemed to be the best way to reconcile this urge I had to tell stories with my urges to create images.
+And I was, as a kid, constantly drawing comic books, and so on.
+So, filmmaking was the way to put pictures and stories together, and that made sense.
+And of course the stories that I chose to tell were science fiction stories: "Terminator," "Aliens" and "The Abyss."
+And with "The Abyss," I was putting together my love of underwater and diving with filmmaking.
+So, you know, merging the two passions.
+Something interesting came out of "The Abyss," which was that to solve a specific narrative problem on that film, which was to create this kind of liquid water creature, we actually embraced computer generated animation, CG.
+And this resulted in the first soft-surface character, CG animation that was ever in a movie.
+And even though the film didn't make any money -- barely broke even, I should say -- I witnessed something amazing, which is that the audience, the global audience, was mesmerized by this apparent magic.
+You know, it's Arthur Clarke's law that any sufficiently advanced technology is indistinguishable from magic.
+They were seeing something magical.
+And so that got me very excited.
+And I thought, "Wow, this is something that needs to be embraced into the cinematic art."
+So, with "Terminator 2," which was my next film, we took that much farther.
+Working with ILM, we created the liquid metal dude in that film. The success hung in the balance on whether that effect would work.
+And it did, and we created magic again, and we had the same result with an audience -- although we did make a little more money on that one.
+So, drawing a line through those two dots of experience came to, "This is going to be a whole new world," this was a whole new world of creativity for film artists.
+So, I started a company with Stan Winston, my good friend Stan Winston, who is the premier make-up and creature designer at that time, and it was called Digital Domain.
+And the concept of the company was that we would leapfrog past the analog processes of optical printers and so on, and we would go right to digital production.
+And we actually did that and it gave us a competitive advantage for a while.
+But we found ourselves lagging in the mid '90s in the creature and character design stuff that we had actually founded the company to do.
+So, I wrote this piece called "Avatar," which was meant to absolutely push the envelope of visual effects, of CG effects, beyond, with realistic human emotive characters generated in CG, and the main characters would all be in CG, and the world would be in CG.
+And the envelope pushed back, and I was told by the folks at my company that we weren't going to be able to do this for a while.
+So, I shelved it, and I made this other movie about a big ship that sinks.
+You know, I went and pitched it to the studio as "'Romeo and Juliet' on a ship: "It's going to be this epic romance, passionate film."
+Secretly, what I wanted to do was I wanted to dive to the real wreck of "Titanic."
+And that's why I made the movie.
+And that's the truth. Now, the studio didn't know that.
+But I convinced them. I said, "We're going to dive to the wreck. We're going to film it for real.
+We'll be using it in the opening of the film.
+It will be really important. It will be a great marketing hook."
+And I talked them into funding an expedition.
+Sounds crazy. But this goes back to that theme about your imagination creating a reality.
+Because we actually created a reality where six months later, I find myself in a Russian submersible two and a half miles down in the north Atlantic, looking at the real Titanic through a view port.
+Not a movie, not HD -- for real.
+Now, that blew my mind.
+And it took a lot of preparation, we had to build cameras and lights and all kinds of things.
+But, it struck me how much this dive, these deep dives, was like a space mission.
+You know, where it was highly technical, and it required enormous planning.
+You get in this capsule, you go down to this dark hostile environment where there is no hope of rescue if you can't get back by yourself.
+And I thought like, "Wow. I'm like, living in a science fiction movie.
+This is really cool."
+And so, I really got bitten by the bug of deep-ocean exploration.
+Of course, the curiosity, the science component of it -- it was everything. It was adventure, it was curiosity, it was imagination.
+And it was an experience that Hollywood couldn't give me.
+Because, you know, I could imagine a creature and we could create a visual effect for it. But I couldn't imagine what I was seeing out that window.
+As we did some of our subsequent expeditions, I was seeing creatures at hydrothermal vents and sometimes things that I had never seen before, sometimes things that no one had seen before, that actually were not described by science at the time that we saw them and imaged them.
+So, I was completely smitten by this, and had to do more.
+And so, I actually made a kind of curious decision.
+After the success of "Titanic," I said, "OK, I'm going to park my day job as a Hollywood movie maker, and I'm going to go be a full-time explorer for a while."
+And so, we started planning these expeditions.
+And we wound up going to the Bismark, and exploring it with robotic vehicles.
+We went back to the Titanic wreck.
+We took little bots that we had created that spooled a fiber optic.
+And the idea was to go in and do an interior survey of that ship, which had never been done.
+Nobody had ever looked inside the wreck. They didn't have the means to do it, so we created technology to do it.
+So, you know, here I am now, on the deck of Titanic, sitting in a submersible, and looking out at planks that look much like this, where I knew that the band had played.
+And I'm flying a little robotic vehicle through the corridor of the ship.
+When I say, "I'm operating it," but my mind is in the vehicle.
+I felt like I was physically present inside the shipwreck of Titanic.
+And it was the most surreal kind of deja vu experience I've ever had, because I would know before I turned a corner what was going to be there before the lights of the vehicle actually revealed it, because I had walked the set for months when we were making the movie.
+And the set was based as an exact replica on the blueprints of the ship.
+So, it was this absolutely remarkable experience.
+And it really made me realize that the telepresence experience -- that you actually can have these robotic avatars, then your consciousness is injected into the vehicle, into this other form of existence.
+It was really, really quite profound.
+And it may be a little bit of a glimpse as to what might be happening some decades out as we start to have cyborg bodies for exploration or for other means in many sort of post-human futures that I can imagine, as a science fiction fan.
+So, having done these expeditions, and really beginning to appreciate what was down there, such as at the deep ocean vents where we had these amazing, amazing animals -- they're basically aliens right here on Earth.
+They live in an environment of chemosynthesis.
+They don't survive on sunlight-based system the way we do.
+And so, you're seeing animals that are living next to water plumes.
+You think they can't possibly exist.
+At the same time I was getting very interested in space science as well -- again, it's the science fiction influence, as a kid.
+And I wound up getting involved with the space community, really involved with NASA, sitting on the NASA advisory board, planning actual space missions, going to Russia, going through the pre-cosmonaut biomedical protocols, and all these sorts of things, to actually go and fly to the international space station with our 3D camera systems.
+And this was fascinating.
+But what I wound up doing was bringing space scientists with us into the deep.
+And taking them down so that they had access -- astrobiologists, planetary scientists, people who were interested in these extreme environments -- taking them down to the vents, and letting them see, and take samples and test instruments, and so on.
+So, here we were making documentary films, but actually doing science, and actually doing space science.
+I'd completely closed the loop between being the science fiction fan, you know, as a kid, and doing this stuff for real.
+And you know, along the way in this journey of discovery, I learned a lot.
+I learned a lot about science. But I also learned a lot about leadership.
+Now you think director has got to be a leader, leader of, captain of the ship, and all that sort of thing.
+I didn't really learn about leadership until I did these expeditions.
+Because I had to, at a certain point, say, "What am I doing out here?
+Why am I doing this? What do I get out of it?"
+We don't make money at these damn shows.
+We barely break even. There is no fame in it.
+People sort of think I went away between "Titanic" and "Avatar" and was buffing my nails someplace, sitting at the beach.
+Made all these films, made all these documentary films for a very limited audience.
+No fame, no glory, no money. What are you doing?
+You're doing it for the task itself, for the challenge -- and the ocean is the most challenging environment there is -- for the thrill of discovery, and for that strange bond that happens when a small group of people form a tightly knit team.
+Because we would do these things with 10, 12 people, working for years at a time, sometimes at sea for two, three months at a time.
+And in that bond, you realize that the most important thing is the respect that you have for them and that they have for you, that you've done a task that you can't explain to someone else.
+When you come back to the shore and you say, "We had to do this, and the fiber optic, and the attentuation, and the this and the that, all the technology of it, and the difficulty, the human-performance aspects of working at sea," you can't explain it to people. It's that thing that maybe cops have, or people in combat that have gone through something together and they know they can never explain it.
+Creates a bond, creates a bond of respect.
+So, when I came back to make my next movie, which was "Avatar," I tried to apply that same principle of leadership, which is that you respect your team, and you earn their respect in return.
+And it really changed the dynamic.
+So, here I was again with a small team, in uncharted territory, doing "Avatar," coming up with new technology that didn't exist before.
+Tremendously exciting.
+Tremendously challenging.
+And we became a family, over a four-and-half year period.
+And it completely changed how I do movies.
+So, people have commented on how, "Well, you know, you brought back the ocean organisms and put them on the planet of Pandora."
+To me, it was more of a fundamental way of doing business, the process itself, that changed as a result of that.
+So, what can we synthesize out of all this?
+You know, what are the lessons learned?
+Well, I think number one is curiosity.
+It's the most powerful thing you own.
+Imagination is a force that can actually manifest a reality.
+And the respect of your team is more important than all the laurels in the world.
+I have young filmmakers come up to me and say, "Give me some advice for doing this."
+And I say, "Don't put limitations on yourself.
+Other people will do that for you -- don't do it to yourself, don't bet against yourself, and take risks."
+NASA has this phrase that they like: "Failure is not an option."
+But failure has to be an option in art and in exploration, because it's a leap of faith.
+And no important endeavor that required innovation was done without risk.
+You have to be willing to take those risks.
+So, that's the thought I would leave you with, is that in whatever you're doing, failure is an option, but fear is not. Thank you.
+If I can leave you with one big idea today, it's that the whole of the data in which we consume is greater that the sum of the parts, and instead of thinking about information overload, what I'd like you to think about is how we can use information so that patterns pop and we can see trends that would otherwise be invisible.
+So what we're looking at right here is a typical mortality chart organized by age.
+This tool that I'm using here is a little experiment.
+It's called Pivot, and with Pivot what I can do is I can choose to filter in one particular cause of deaths -- say, accidents.
+And, right away, I see there's a different pattern that emerges.
+This is because, in the mid-area here, people are at their most active, and over here they're at their most frail.
+We can step back out again and then reorganize the data by cause of death, seeing that circulatory diseases and cancer are the usual suspects, but not for everyone.
+If we go ahead and we filter by age -- say 40 years or less -- we see that accidents are actually the greatest cause that people have to be worried about.
+And if you drill into that, it's especially the case for men.
+So you get the idea that viewing information, viewing data in this way, is a lot like swimming in a living information info-graphic.
+And if we can do this for raw data, why not do it for content as well?
+So what we have right here is the cover of every single Sports Illustrated ever produced.
+It's all here; it's all on the web.
+You can go back to your rooms and try this after my talk.
+With Pivot, you can drill into a decade.
+You can drill into a particular year.
+You can jump right into a specific issue.
+So I'm looking at this; I see the athletes that have appeared in this issue, the sports.
+I'm a Lance Armstrong fan, so I'll go ahead and I'll click on that, which reveals, for me, all the issues in which Lance Armstrong's been a part of.
+Now, if I want to just kind of take a peek at these, I might think, "Well, what about taking a look at all of cycling?"

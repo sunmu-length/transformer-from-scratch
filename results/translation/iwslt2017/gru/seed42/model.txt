@@ -1,0 +1,3 @@
+GRUEncoderDecoder(vocab=10244, embed=512, hidden=512)
+
+parameters: 12071424

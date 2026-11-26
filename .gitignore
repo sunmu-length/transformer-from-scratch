@@ -2,6 +2,10 @@
 # Keep data-pipeline source files tracked; ignore downloaded/generated data.
 data/*
 !data/*.py
+data/raw/
+data/processed/
+*.npz
+*.npy
 *.pth
 *.pt
 *.ckpt
