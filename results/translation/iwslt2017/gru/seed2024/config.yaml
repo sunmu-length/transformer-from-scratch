@@ -1,0 +1,31 @@
+data:
+  path: data/processed/iwslt2017
+  max_tokens: 4096
+  max_len: 512
+  num_workers: 0
+model:
+  type: gru
+  d_model: 512
+  hidden_size: 512
+  dropout: 0.1
+training:
+  steps: 24000
+  warmup_steps: 4000
+  label_smoothing: 0.1
+  accumulation: 4
+  grad_clip: 1.0
+  amp: true
+  eval_every: 500
+  bleu_every: 2000
+  valid_bleu_sentences: 300
+  save_every: 500
+  keep_last: 5
+  early_stop_patience: 4
+  checkpoint_dir: checkpoints/iwslt2017/gru
+  results_dir: results/translation/iwslt2017/gru
+  seed: 2024
+decoding:
+  beam_size: 4
+  length_penalty: 0.6
+  max_len_delta: 50
+  max_len_cap: 512

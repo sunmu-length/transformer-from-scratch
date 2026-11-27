@@ -1,3 +1,7 @@
 system,seed,bleu,chrf,checkpoint
-transformer,42,31.6019,57.0957,checkpoints\iwslt2017\transformer\seed42\avg.pt
-gru,42,26.9583,53.8834,checkpoints\iwslt2017\gru\seed42\avg.pt
+transformer,13,7.5134,29.5942,checkpoints\iwslt2017\transformer\seed13\avg.pt
+transformer,42,31.6617,56.6017,checkpoints\iwslt2017\transformer\seed42\avg.pt
+transformer,2024,15.6570,39.5971,checkpoints\iwslt2017\transformer\seed2024\avg.pt
+gru,13,27.6458,53.7203,checkpoints\iwslt2017\gru\seed13\avg.pt
+gru,42,26.8057,53.2817,checkpoints\iwslt2017\gru\seed42\avg.pt
+gru,2024,26.9542,53.4066,checkpoints\iwslt2017\gru\seed2024\avg.pt

@@ -221,22 +221,24 @@ To go beyond the synthetic benchmark, the repository now includes a deliberately
 
 ### Results
 
-| System | Parameters | Valid BLEU | Test BLEU (1,000 sentences) | chrF |
-|---|---:|---:|---:|---:|
-| Transformer base | 49.4M | 37.18 | 31.60 | 57.10 |
-| GRU + Bahdanau attention | 12.1M | 32.11 | 26.96 | 53.88 |
+| System | Parameters | Valid BLEU (mean ± std) | Full test BLEU (mean ± std) | Per-seed test BLEU |
+|---|---:|---:|---:|---|
+| Transformer base | 49.4M | 21.61 ± 14.22 | 18.28 ± 12.29 | 31.66 / 15.66 / 7.51 |
+| GRU + Bahdanau attention | 12.1M | 32.53 ± 0.59 | 27.14 ± 0.45 | 26.81 / 27.65 / 26.95 |
 
-The Transformer beats the GRU baseline by **4.64 test BLEU** (31.60 vs 26.96) and **5.07 validation BLEU** (37.18 vs 32.11), while having about 4× more parameters. The Transformer uses averaging of the last five checkpoints; its best validation BLEU was 37.43 at step 20,000. Training took about 1.83 h for the Transformer and 2.13 h for the GRU on the RTX 5060 Laptop.
+This is a **negative result for seed robustness**. The best Transformer seed reaches **31.66 test BLEU**, but the other two seeds underfit badly (15.66 and 7.51), giving a mean of 18.28 ± 12.29. The GRU is much more stable (27.14 ± 0.45) and has the higher mean, while its peak (27.65) is below the best Transformer run. Under this paper-style recipe and compute budget, the Transformer is not reliably better than the GRU baseline across seeds.
+
+The Transformer uses averaging of the last five checkpoints. The high variance is consistent with Post-LN + Noam instability; possible stabilizers are a lower learning-rate factor, longer warmup, a larger effective batch, or gradient-norm logging. Those are left as future work rather than silently changing the recipe.
 
 ![IWSLT2017 Transformer vs GRU test BLEU](results/translation/iwslt2017/bleu_comparison.png)
 
-The sacreBLEU signature for the reported test number is:
+The full 8,079-sentence test split is used, with three seeds per system (13 / 42 / 2024). The sacreBLEU signature is:
 
 ```text
 nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0
 ```
 
-The test number is computed on the first 1,000 sentences of the 8,079-sentence test split to keep the CPU/GPU budget reasonable. IWSLT2017 is a TED-domain corpus; these BLEU values are **not comparable** to the paper's WMT14 EN-DE 27.3/28.4 results.
+IWSLT2017 is a TED-domain corpus; these BLEU values are **not comparable** to the paper's WMT14 EN-DE 27.3/28.4 results. Training took roughly 1.8–2.4 h per seed on the RTX 5060 Laptop; full test decoding took about 1 h per Transformer seed and 2.5–3 h per GRU seed.
 
 ### Reproduction Commands
 
@@ -252,8 +254,8 @@ python scripts/train_translation.py \
 python scripts/evaluate_bleu.py \
   --config configs/transformer_iwslt2017.yaml \
   --checkpoint checkpoints/iwslt2017/transformer/seed42/avg.pt \
-  --split test --max-sentences 1000 \
-  --output results/translation/iwslt2017/transformer/seed42/test_avg \
+  --split test --max-sentences 0 \
+  --output results/translation/iwslt2017/transformer/seed42/test_full \
   --device cuda
 
 # Train the GRU baseline.
@@ -263,8 +265,7 @@ python scripts/train_translation.py \
 
 ### Plan A Limitations
 
-- Only one IWSLT seed has been run so far; the planned 3-seed mean ± std is still pending.
-- Test BLEU uses a 1,000-sentence subset, not the full 8,079-sentence test split.
+- The Transformer is seed-sensitive under Post-LN + Noam at this scale; two of three seeds underfit. The reported mean is dominated by this instability, not a fair estimate of the architecture's best-case quality.
 - The GRU baseline has fewer parameters (12.1M vs 49.4M); it is a matched-recipe baseline, not a parameter-matched one.
 - Beam search recomputes decoder prefixes instead of using a KV cache; results are correct but slower.
 - No WMT14, big model, full Table 3, or constituency parsing is included.

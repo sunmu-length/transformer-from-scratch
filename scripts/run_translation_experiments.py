@@ -56,6 +56,12 @@ def parse_args() -> argparse.Namespace:
         default=1000,
         help="0 means the full test split.",
     )
+    parser.add_argument(
+        "--eval-subdir",
+        type=str,
+        default="test_avg",
+        help="Subdirectory under each seed for BLEU outputs.",
+    )
     parser.add_argument("--steps", type=int, default=None)
     parser.add_argument("--max-valid-bleu", type=int, default=None)
     parser.add_argument("--skip-train", action="store_true")
@@ -121,7 +127,7 @@ def main() -> None:
             if not checkpoint.exists():
                 checkpoint = checkpoint_dir / "best.pt"
 
-            eval_dir = results_dir / "test_avg"
+            eval_dir = results_dir / args.eval_subdir
             if not args.skip_eval:
                 if not checkpoint.exists():
                     print(
