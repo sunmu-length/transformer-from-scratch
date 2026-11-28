@@ -70,8 +70,8 @@ def train_steps(
     accumulation: int = 1,
     max_grad_norm: float = 1.0,
     amp: bool = True,
-) -> Iterator[tuple[int, float, float]]:
-    """Yield ``(step, mean_loss, lr)`` after each optimizer update."""
+) -> Iterator[tuple[int, float, float, float]]:
+    """Yield ``(step, mean_loss, lr, grad_norm)`` after each update."""
     if steps < 1:
         raise ValueError(f"steps must be positive; got {steps}.")
     if accumulation < 1:
@@ -109,7 +109,7 @@ def train_steps(
             micro_steps += 1
 
             if micro_steps >= accumulation:
-                torch.nn.utils.clip_grad_norm_(
+                grad_norm = torch.nn.utils.clip_grad_norm_(
                     model.parameters(), max_grad_norm
                 )
                 optimizer.step()
@@ -120,6 +120,7 @@ def train_steps(
                     completed_steps,
                     running_loss / accumulation,
                     current_lr,
+                    float(grad_norm),
                 )
                 running_loss = 0.0
                 micro_steps = 0

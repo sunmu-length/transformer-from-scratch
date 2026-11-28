@@ -130,6 +130,7 @@ def main() -> None:
         optimizer,
         d_model=int(config["model"].get("d_model", 512)),
         warmup_steps=int(training["warmup_steps"]),
+        factor=float(training.get("lr_factor", 1.0)),
     )
     criterion = LabelSmoothingCrossEntropy(
         smoothing=float(training["label_smoothing"]),
@@ -169,6 +170,7 @@ def main() -> None:
             "step",
             "lr",
             "train_loss",
+            "grad_norm",
             "val_loss",
             "val_token_accuracy",
             "val_bleu",
@@ -184,7 +186,7 @@ def main() -> None:
     completed_steps = 0
 
     try:
-        for step, train_loss, lr in train_steps(
+        for step, train_loss, lr, grad_norm in train_steps(
             model,
             train_loader,
             optimizer,
@@ -201,7 +203,8 @@ def main() -> None:
                 elapsed = max(time.time() - start_time, 1e-6)
                 print(
                     f"step {step}/{total_steps} | loss {train_loss:.4f} | "
-                    f"lr {lr:.6f} | {step / elapsed:.2f} steps/s"
+                    f"grad_norm {grad_norm:.3f} | lr {lr:.6f} | "
+                    f"{step / elapsed:.2f} steps/s"
                 )
 
             should_eval = step % eval_every == 0 or step == total_steps
@@ -286,6 +289,7 @@ def main() -> None:
                     step,
                     f"{lr:.8f}",
                     f"{train_loss:.6f}",
+                    f"{grad_norm:.6f}",
                     f"{metrics['loss']:.6f}",
                     f"{metrics['token_accuracy']:.6f}",
                     "" if valid_bleu is None else f"{valid_bleu:.4f}",

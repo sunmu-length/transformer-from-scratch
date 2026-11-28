@@ -97,8 +97,9 @@ def test_train_steps_and_evaluation() -> None:
             amp=False,
         )
     )
-    assert [step for step, _, _ in updates] == [1, 2]
-    assert all(loss == loss and loss >= 0 for _, loss, _ in updates)
+    assert [step for step, _, _, _ in updates] == [1, 2]
+    assert all(loss == loss and loss >= 0 for _, loss, _, _ in updates)
+    assert all(grad_norm >= 0 for _, _, _, grad_norm in updates)
 
     metrics = evaluate_loss(
         model, valid_loader, pad_idx=0, device="cpu", amp=False

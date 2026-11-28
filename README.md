@@ -215,7 +215,7 @@ To go beyond the synthetic benchmark, the repository now includes a deliberately
 - **Data:** IWSLT2017 De–En, 206,112 train / 888 valid / 8,079 test pairs
 - **Tokenization:** joint De+En BPE, 10k types, shared vocabulary
 - **Model:** base Transformer, 6+6 layers, `d_model=512`, 8 heads, `d_ff=2048`, dropout 0.1, 49.4M parameters
-- **Training:** 24,000 steps, Noam warmup 4,000, label smoothing 0.1, Adam `(0.9, 0.98, 1e-9)`, bf16, 4,096-token micro-batches, gradient accumulation 4
+- **Training:** 24,000 steps, label smoothing 0.1, Adam `(0.9, 0.98, 1e-9)`, bf16, 4,096-token micro-batches, gradient accumulation 4. The paper-style Noam schedule uses warmup 4,000 and factor 1.0; the headline stable run uses warmup 6,000 and factor 0.5.
 - **Inference:** beam 4, GNMT length penalty 0.6, max output `min(src_len + 50, 512)`
 - **Metric:** sacreBLEU 13a on detokenized text
 
@@ -223,14 +223,21 @@ To go beyond the synthetic benchmark, the repository now includes a deliberately
 
 | System | Parameters | Valid BLEU (mean ± std) | Full test BLEU (mean ± std) | Per-seed test BLEU |
 |---|---:|---:|---:|---|
-| Transformer base | 49.4M | 21.61 ± 14.22 | 18.28 ± 12.29 | 31.66 / 15.66 / 7.51 |
+| Transformer, paper-style lr | 49.4M | 21.61 ± 14.22 | 18.28 ± 12.29 | 31.66 / 15.66 / 7.51 |
+| Transformer, stable lr | 49.4M | **38.97 ± 0.36** | **32.25 ± 0.11** | 32.33 / 32.30 / 32.13 |
 | GRU + Bahdanau attention | 12.1M | 32.53 ± 0.59 | 27.14 ± 0.45 | 26.81 / 27.65 / 26.95 |
 
-This is a **negative result for seed robustness**. The best Transformer seed reaches **31.66 test BLEU**, but the other two seeds underfit badly (15.66 and 7.51), giving a mean of 18.28 ± 12.29. The GRU is much more stable (27.14 ± 0.45) and has the higher mean, while its peak (27.65) is below the best Transformer run. Under this paper-style recipe and compute budget, the Transformer is not reliably better than the GRU baseline across seeds.
+The paper-style recipe (Noam factor 1.0, warmup 4,000) exposed severe seed instability: only seed 42 converged (31.66 test BLEU), while seeds 13 and 2024 underfit (15.66 and 7.51). Lowering the Noam factor to **0.5** and extending warmup to **6,000** stabilized all three seeds:
 
-The Transformer uses averaging of the last five checkpoints. The high variance is consistent with Post-LN + Noam instability; possible stabilizers are a lower learning-rate factor, longer warmup, a larger effective batch, or gradient-norm logging. Those are left as future work rather than silently changing the recipe.
+- stable Transformer: **32.25 ± 0.11** test BLEU, a **+5.12** improvement over the GRU mean (27.14 ± 0.45)
+- validation BLEU: **38.97 ± 0.36**, versus 32.53 ± 0.59 for the GRU
+- all three stable seeds fall in 32.13–32.33 test BLEU
 
-![IWSLT2017 Transformer vs GRU test BLEU](results/translation/iwslt2017/bleu_comparison.png)
+The original recipe is retained in the table as an **instability ablation**, not as the headline result. The stable recipe is a deliberate deviation from the paper schedule; without it, the three-seed mean is not a meaningful estimate of Transformer quality at this scale.
+
+Strict caveat: the GRU uses the original recipe, while the stabilized Transformer uses the lower-lr/longer-warmup recipe. This is not a perfectly matched architecture comparison; GRU was already stable under the original recipe and was not retrained with the stabilized schedule.
+
+![IWSLT2017 seed stability and GRU baseline](results/translation/iwslt2017/bleu_comparison.png)
 
 The full 8,079-sentence test split is used, with three seeds per system (13 / 42 / 2024). The sacreBLEU signature is:
 
@@ -240,22 +247,24 @@ nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0
 
 IWSLT2017 is a TED-domain corpus; these BLEU values are **not comparable** to the paper's WMT14 EN-DE 27.3/28.4 results. Training took roughly 1.8–2.4 h per seed on the RTX 5060 Laptop; full test decoding took about 1 h per Transformer seed and 2.5–3 h per GRU seed.
 
+Per-run results are in [summary_all.csv](results/translation/iwslt2017/summary_all.csv); the machine-readable aggregate is [summary_all.json](results/translation/iwslt2017/summary_all.json).
+
 ### Reproduction Commands
 
 ```bash
 # Download, parse, train joint BPE, and cache encoded splits.
 python scripts/prepare_data.py --dataset iwslt2017 --bpe-size 10000
 
-# Train the base Transformer.
+# Train the stabilized Transformer (lr_factor=0.5, warmup=6000).
 python scripts/train_translation.py \
-  --config configs/transformer_iwslt2017.yaml --seed 42 --device cuda
+  --config configs/transformer_iwslt2017_stable.yaml --seed 42 --device cuda
 
-# Evaluate on the test split.
+# Evaluate on the full test split.
 python scripts/evaluate_bleu.py \
-  --config configs/transformer_iwslt2017.yaml \
-  --checkpoint checkpoints/iwslt2017/transformer/seed42/avg.pt \
+  --config configs/transformer_iwslt2017_stable.yaml \
+  --checkpoint checkpoints/iwslt2017/transformer_stable/seed42/avg.pt \
   --split test --max-sentences 0 \
-  --output results/translation/iwslt2017/transformer/seed42/test_full \
+  --output results/translation/iwslt2017/transformer_stable/seed42/test_full \
   --device cuda
 
 # Train the GRU baseline.
@@ -265,8 +274,8 @@ python scripts/train_translation.py \
 
 ### Plan A Limitations
 
-- The Transformer is seed-sensitive under Post-LN + Noam at this scale; two of three seeds underfit. The reported mean is dominated by this instability, not a fair estimate of the architecture's best-case quality.
-- The GRU baseline has fewer parameters (12.1M vs 49.4M); it is a matched-recipe baseline, not a parameter-matched one.
+- The headline Transformer result uses `lr_factor=0.5` and `warmup=6000`, a deliberate deviation from the paper's Noam schedule. The original recipe is kept as an instability ablation.
+- The GRU uses the original recipe, not the stabilized one; the architecture comparison is therefore not perfectly matched. The GRU has fewer parameters (12.1M vs 49.4M).
 - Beam search recomputes decoder prefixes instead of using a KV cache; results are correct but slower.
 - No WMT14, big model, full Table 3, or constituency parsing is included.
 
