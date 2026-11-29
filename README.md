@@ -59,6 +59,19 @@ The project now includes:
 - Training-loss curves and validation-accuracy plots
 - Decoder self-attention and cross-attention heatmaps
 
+**Week 5 — reduced real translation**
+
+- IWSLT2017 De–En data, joint BPE, beam search, sacreBLEU
+- Stable Transformer 3-seed full test: 32.25 ± 0.11 BLEU
+- GRU + Bahdanau baseline 3-seed: 27.14 ± 0.45 BLEU
+- Original-recipe seed instability retained as an ablation
+
+**Week 6 — planned**
+
+- KV-cache incremental decoding
+- Batched beam search across sentences
+- BLEU-preserving decoding speed benchmark
+
 ## Project Structure
 
 ```text
@@ -206,7 +219,7 @@ The last decoder layer learns the alignment needed for the reverse task. The exa
 - These numbers come from a single seed on a synthetic task. They are intended as a reproducible sanity check, not a general claim about Transformer variants.
 - BLEU is not meaningful for synthetic `w0…w31` tokens, so token accuracy and exact match are used. BLEU evaluation on a real corpus is left as future work.
 
-## Reduced Real-Translation Reproduction (Plan A)
+## Week 5 — Reduced Real-Translation Reproduction
 
 To go beyond the synthetic benchmark, the repository now includes a deliberately reduced De–En translation pipeline. This is **not** a WMT14 reproduction; it is a course-scale experiment that adds real data, beam search, sacreBLEU, and a non-Transformer baseline.
 
@@ -272,7 +285,7 @@ python scripts/train_translation.py \
   --config configs/gru_iwslt2017.yaml --seed 42 --device cuda
 ```
 
-### Plan A Limitations
+### Week 5 Limitations
 
 - The headline Transformer result uses `lr_factor=0.5` and `warmup=6000`, a deliberate deviation from the paper's Noam schedule. The original recipe is kept as an instability ablation.
 - The GRU uses the original recipe, not the stabilized one; the architecture comparison is therefore not perfectly matched. The GRU has fewer parameters (12.1M vs 49.4M).
@@ -285,7 +298,21 @@ python scripts/train_translation.py \
 - [x] **Week 2** — Encoder, Decoder, and the full-model forward pass
 - [x] **Week 3** — Training pipeline, data loader, loss, and Noam scheduler
 - [x] **Week 4** — Ablation experiments, results, and documentation
-- [x] **Plan A** — IWSLT2017 De–En reduced reproduction with sacreBLEU and a GRU baseline
+- [x] **Week 5** — IWSLT2017 De–En reduced reproduction, sacreBLEU, and a GRU baseline
+- [ ] **Week 6** — Inference acceleration: KV-cache decoding and batched beam search (planned)
+
+## Week 6 — Inference Acceleration (Planned)
+
+The current beam search recomputes the full decoder prefix at every step and decodes one sentence at a time. Week 6 will replace this with incremental decoding and batched search, without changing model quality.
+
+Planned work:
+
+- Add optional **KV-cache** support to decoder self-attention and encoder–decoder cross-attention.
+- Add an incremental `decode_step` path and cached Transformer/GRU adapters.
+- Implement **batched beam search** with per-sentence beams, EOS handling, length penalty, and padding masks.
+- Test cached logits against full-prefix decoding; test batch independence.
+- Benchmark 1,000 and full 8,079 test sentences: BLEU, sentences/s, wall-clock, peak VRAM.
+- Acceptance target: BLEU within ±0.2 of the current stable Transformer, and at least a 2× decoding speedup.
 
 ## References
 
