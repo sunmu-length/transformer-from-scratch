@@ -1,4 +1,4 @@
-# Author: [HanShilin] | Student ID: [2260031599]
+# Author: [SunMuzihang] | Student ID: [2260031490]
 
 """Joint BPE tokenization built on top of ``subword-nmt``."""
 
