@@ -1,4 +1,4 @@
-# Author: [SunMuzihang] | Student ID: [2260031490]
+# Author: [Hanshilin] | Student ID: [2260031599]
 
 """Text normalization, IWSLT parsing, and BPE detokenization."""
 
