@@ -1,0 +1,6 @@
+{
+  "bleu": 32.29672034656296,
+  "chrf": 56.99300190815869,
+  "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+  "chrf_signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0"
+}
