@@ -198,3 +198,83 @@ class MultiHeadAttention(nn.Module):
             weights = None
 
         return output, weights
+
+    def forward_cached(
+        self,
+        query: Tensor,
+        key: Optional[Tensor] = None,
+        value: Optional[Tensor] = None,
+        key_padding_mask: Optional[Tensor] = None,
+        attn_mask: Optional[Tensor] = None,
+        past_key_value: Optional[tuple[Tensor, Tensor]] = None,
+        is_cross_attention: bool = False,
+    ) -> tuple[Tensor, tuple[Tensor, Tensor]]:
+        """Cached attention for incremental decoding.
+
+        Self-attention appends the new keys/values to ``past_key_value``.
+        Cross-attention computes the encoder K/V once and reuses it. Returns
+        the attention output and the present ``(key, value)`` cache; both are
+        shaped ``(B, H, L_total, d_k)``.
+        """
+        if key is None:
+            key = query
+        if value is None:
+            value = key
+
+        batch_size, tgt_len, _ = query.size()
+        q = self._split_heads(self.q_proj(query))
+
+        if is_cross_attention:
+            if past_key_value is None:
+                k = self._split_heads(self.k_proj(key))
+                v = self._split_heads(self.v_proj(value))
+            else:
+                k, v = past_key_value
+            present = (k, v)
+        else:
+            new_k = self._split_heads(self.k_proj(key))
+            new_v = self._split_heads(self.v_proj(value))
+            if past_key_value is not None:
+                k = torch.cat([past_key_value[0], new_k], dim=2)
+                v = torch.cat([past_key_value[1], new_v], dim=2)
+            else:
+                k, v = new_k, new_v
+            present = (k, v)
+
+        total_len = k.size(2)
+        mask: Optional[Tensor] = None
+        if attn_mask is not None:
+            mask = attn_mask.to(torch.bool)
+            if mask.dim() == 2:
+                mask = mask.unsqueeze(0).unsqueeze(0)
+            elif mask.dim() != 4:
+                raise ValueError(
+                    "attn_mask must have shape (L, S) or (B, H, L, S); "
+                    f"got {tuple(mask.shape)}."
+                )
+        elif not is_cross_attention and tgt_len > 1:
+            past_len = total_len - tgt_len
+            query_positions = torch.arange(
+                past_len, total_len, device=query.device
+            )
+            key_positions = torch.arange(total_len, device=query.device)
+            causal = key_positions.unsqueeze(0) > query_positions.unsqueeze(1)
+            mask = causal.unsqueeze(0).unsqueeze(0)
+
+        if key_padding_mask is not None:
+            if key_padding_mask.dim() != 2:
+                raise ValueError(
+                    "key_padding_mask must have shape (B, S); "
+                    f"got {tuple(key_padding_mask.shape)}."
+                )
+            padding = key_padding_mask.to(torch.bool).unsqueeze(1).unsqueeze(2)
+            mask = padding if mask is None else mask | padding
+
+        output, _ = scaled_dot_product_attention(
+            q, k, v, mask=mask, dropout=self.attn_dropout
+        )
+        output = output.transpose(1, 2).contiguous().view(
+            batch_size, tgt_len, self.d_model
+        )
+        output = self.out_proj(output)
+        return output, present

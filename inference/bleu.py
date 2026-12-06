@@ -10,12 +10,14 @@ from typing import Sequence
 import sacrebleu
 import torch
 from torch import Tensor
+from torch.nn.utils.rnn import pad_sequence
 from tqdm import tqdm
 
 from data.bpe import BPETokenizer
 from data.vocab import Vocab
 
 from .adapters import build_adapter
+from .batched_beam_search import batched_beam_search
 from .beam_search import beam_search
 
 
@@ -68,6 +70,8 @@ def evaluate_bleu_dataset(
     max_len_delta: int = 50,
     max_len_cap: int = 512,
     max_sentences: int | None = None,
+    use_cache: bool = False,
+    batch_sentences: int = 1,
 ) -> tuple[dict[str, float | str], list[str]]:
     """Generate translations for ``dataset`` and compute corpus BLEU."""
     if len(dataset) != len(references):
@@ -84,27 +88,69 @@ def evaluate_bleu_dataset(
     model.eval()
     hypotheses: list[str] = []
     try:
-        for index in tqdm(range(count), desc="decode", leave=False):
-            src, _ = dataset[index]
-            src = src.unsqueeze(0).to(device)
-            src_len = torch.tensor([src.size(1)], dtype=torch.long, device=device)
-            adapter = build_adapter(
-                model,
-                src,
-                src_len,
-                pad_idx=vocab.pad_idx,
-                bos_idx=vocab.bos_idx,
-                eos_idx=vocab.eos_idx,
-                vocab_size=len(vocab),
-            )
-            max_len = min(int(src.size(1)) + max_len_delta, max_len_cap)
-            token_ids = beam_search(
-                adapter,
-                max_len=max_len,
-                beam_size=beam_size,
-                alpha=alpha,
-            )
-            hypotheses.append(ids_to_text(token_ids, vocab, tokenizer))
+        if batch_sentences > 1:
+            if getattr(model, "model_type", "transformer") == "gru":
+                raise ValueError(
+                    "Batched beam search is only implemented for Transformer."
+                )
+            for start in tqdm(
+                range(0, count, batch_sentences),
+                desc="decode-batch",
+                leave=False,
+            ):
+                end = min(start + batch_sentences, count)
+                sources = [dataset[index][0] for index in range(start, end)]
+                src_batch = pad_sequence(
+                    sources,
+                    batch_first=True,
+                    padding_value=vocab.pad_idx,
+                ).to(device)
+                src_lengths = torch.tensor(
+                    [len(source) for source in sources],
+                    dtype=torch.long,
+                    device=device,
+                )
+                batch_ids = batched_beam_search(
+                    model,
+                    src_batch,
+                    src_lengths,
+                    pad_idx=vocab.pad_idx,
+                    bos_idx=vocab.bos_idx,
+                    eos_idx=vocab.eos_idx,
+                    beam_size=beam_size,
+                    alpha=alpha,
+                    max_len_delta=max_len_delta,
+                    max_len_cap=max_len_cap,
+                )
+                hypotheses.extend(
+                    ids_to_text(token_ids, vocab, tokenizer)
+                    for token_ids in batch_ids
+                )
+        else:
+            for index in tqdm(range(count), desc="decode", leave=False):
+                src, _ = dataset[index]
+                src = src.unsqueeze(0).to(device)
+                src_len = torch.tensor(
+                    [src.size(1)], dtype=torch.long, device=device
+                )
+                adapter = build_adapter(
+                    model,
+                    src,
+                    src_len,
+                    pad_idx=vocab.pad_idx,
+                    bos_idx=vocab.bos_idx,
+                    eos_idx=vocab.eos_idx,
+                    vocab_size=len(vocab),
+                    use_cache=use_cache,
+                )
+                max_len = min(int(src.size(1)) + max_len_delta, max_len_cap)
+                token_ids = beam_search(
+                    adapter,
+                    max_len=max_len,
+                    beam_size=beam_size,
+                    alpha=alpha,
+                )
+                hypotheses.append(ids_to_text(token_ids, vocab, tokenizer))
     finally:
         if was_training:
             model.train()

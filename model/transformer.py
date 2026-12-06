@@ -196,6 +196,40 @@ class Transformer(nn.Module):
             memory_key_padding_mask=memory_key_padding_mask,
         )
 
+    def decode_step(
+        self,
+        tgt_tokens: Tensor,
+        memory: Tensor,
+        past_key_values: Optional[list] = None,
+        tgt_mask: Optional[Tensor] = None,
+        tgt_key_padding_mask: Optional[Tensor] = None,
+        memory_key_padding_mask: Optional[Tensor] = None,
+    ) -> tuple[Tensor, list]:
+        """Decode new target tokens using cached decoder self/cross K/V.
+
+        ``tgt_tokens`` contains only the newly appended tokens during
+        incremental decoding (typically one token). Pass the full target
+        prefix with ``past_key_values=None`` for a cache prefill.
+        """
+        self._check_tokens(tgt_tokens, "tgt")
+        past_len = 0
+        if past_key_values is not None and len(past_key_values) > 0:
+            past_len = past_key_values[0][0][0].size(2)
+
+        x = self.tgt_embedding(tgt_tokens, start_pos=past_len)
+        if tgt_key_padding_mask is None and past_len == 0:
+            tgt_key_padding_mask = padding_mask(tgt_tokens, self.pad_idx)
+
+        hidden, present = self.decoder.forward_cached(
+            x,
+            memory,
+            past_key_values=past_key_values,
+            tgt_mask=tgt_mask,
+            tgt_key_padding_mask=tgt_key_padding_mask,
+            memory_key_padding_mask=memory_key_padding_mask,
+        )
+        return self.generator(hidden), present
+
     def forward(
         self,
         src_tokens: Tensor,

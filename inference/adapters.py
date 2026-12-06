@@ -50,6 +50,47 @@ class TransformerAdapter:
         return self.model.generator(hidden[:, -1, :])
 
 
+class CachedTransformerAdapter(TransformerAdapter):
+    """Transformer adapter using incremental KV-cache decoding."""
+
+    def __init__(self, *args, **kwargs) -> None:
+        super().__init__(*args, **kwargs)
+        self.past_key_values = None
+
+    def step(self, prefixes: Tensor) -> Tensor:
+        batch = prefixes.size(0)
+        memory = self.memory.repeat(batch, 1, 1)
+        source_padding = (
+            None
+            if self.source_padding is None
+            else self.source_padding.repeat(batch, 1)
+        )
+        tokens = prefixes[:, -1:]
+        logits, self.past_key_values = self.model.decode_step(
+            tokens,
+            memory,
+            past_key_values=self.past_key_values,
+            memory_key_padding_mask=source_padding,
+        )
+        return logits[:, -1, :]
+
+    def reorder(self, indices: Tensor) -> None:
+        if self.past_key_values is None:
+            return
+
+        def reorder_kv(kv: tuple[Tensor, Tensor]) -> tuple[Tensor, Tensor]:
+            key, value = kv
+            return (
+                key.index_select(0, indices),
+                value.index_select(0, indices),
+            )
+
+        self.past_key_values = [
+            (reorder_kv(self_kv), reorder_kv(cross_kv))
+            for self_kv, cross_kv in self.past_key_values
+        ]
+
+
 class GRUAdapter:
     def __init__(
         self,
@@ -86,11 +127,17 @@ def build_adapter(
     bos_idx: int,
     eos_idx: int,
     vocab_size: int,
+    use_cache: bool = False,
 ):
     if getattr(model, "model_type", "transformer") == "gru":
+        if use_cache:
+            raise ValueError("KV-cache decoding is only implemented for Transformer.")
         return GRUAdapter(
             model, src, src_len, pad_idx, bos_idx, eos_idx, vocab_size
         )
-    return TransformerAdapter(
+    adapter_class = (
+        CachedTransformerAdapter if use_cache else TransformerAdapter
+    )
+    return adapter_class(
         model, src, src_len, pad_idx, bos_idx, eos_idx, vocab_size
     )

@@ -59,7 +59,7 @@ def beam_search(
         log_probs[:, adapter.pad_idx] = float("-inf")
         log_probs[:, adapter.bos_idx] = float("-inf")
 
-        candidates: list[tuple[list[int], float]] = []
+        candidates: list[tuple[list[int], float, int]] = []
         for beam_index, (tokens, score) in enumerate(beams):
             scores, token_ids = torch.topk(
                 log_probs[beam_index], k=beam_size
@@ -79,10 +79,18 @@ def beam_search(
                             )
                         )
                 else:
-                    candidates.append((new_tokens, new_score))
+                    candidates.append((new_tokens, new_score, beam_index))
 
         candidates.sort(key=lambda item: item[1], reverse=True)
-        beams = candidates[:beam_size]
+        selected = candidates[:beam_size]
+        if selected and hasattr(adapter, "reorder"):
+            parent_indices = torch.tensor(
+                [parent for _, _, parent in selected],
+                dtype=torch.long,
+                device=adapter.device,
+            )
+            adapter.reorder(parent_indices)
+        beams = [(tokens, score) for tokens, score, _ in selected]
 
     if completed:
         _, best_tokens = max(completed, key=lambda item: item[0])

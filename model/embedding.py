@@ -52,14 +52,21 @@ class PositionalEncoding(nn.Module):
 
         self.register_buffer("pe", pe.unsqueeze(0), persistent=False)
 
-    def forward(self, x: Tensor) -> Tensor:
-        """Add positional information to ``x`` of shape ``(B, L, d_model)``."""
+    def forward(self, x: Tensor, start_pos: int = 0) -> Tensor:
+        """Add positional information to ``x`` of shape ``(B, L, d_model)``.
+
+        ``start_pos`` allows incremental decoding to use the correct absolute
+        positions instead of always starting from zero.
+        """
         seq_len = x.size(1)
-        if seq_len > self.pe.size(1):
+        if start_pos < 0:
+            raise ValueError(f"start_pos must be non-negative; got {start_pos}.")
+        end_pos = start_pos + seq_len
+        if end_pos > self.pe.size(1):
             raise ValueError(
-                f"Sequence length {seq_len} exceeds max_len={self.pe.size(1)}."
+                f"Sequence length {end_pos} exceeds max_len={self.pe.size(1)}."
             )
-        x = x + self.pe[:, :seq_len]
+        x = x + self.pe[:, start_pos:end_pos]
         return self.dropout(x)
 
 
@@ -80,14 +87,17 @@ class LearnedPositionalEncoding(nn.Module):
 
         nn.init.normal_(self.positions.weight, mean=0.0, std=0.02)
 
-    def forward(self, x: Tensor) -> Tensor:
+    def forward(self, x: Tensor, start_pos: int = 0) -> Tensor:
         """Add learned positional embeddings to ``x`` of shape ``(B, L, d_model)``."""
         seq_len = x.size(1)
-        if seq_len > self.max_len:
+        if start_pos < 0:
+            raise ValueError(f"start_pos must be non-negative; got {start_pos}.")
+        end_pos = start_pos + seq_len
+        if end_pos > self.max_len:
             raise ValueError(
-                f"Sequence length {seq_len} exceeds max_len={self.max_len}."
+                f"Sequence length {end_pos} exceeds max_len={self.max_len}."
             )
-        positions = torch.arange(seq_len, device=x.device)
+        positions = torch.arange(start_pos, end_pos, device=x.device)
         return self.dropout(x + self.positions(positions))
 
 
@@ -136,7 +146,7 @@ class TransformerEmbedding(nn.Module):
                 f"got {positional_encoding!r}."
             )
 
-    def forward(self, tokens: Tensor) -> Tensor:
+    def forward(self, tokens: Tensor, start_pos: int = 0) -> Tensor:
         """Embed ``tokens`` of shape ``(B, L)`` into ``(B, L, d_model)``."""
         x = self.token_embedding(tokens) * self.scale
-        return self.positional_encoding(x)
+        return self.positional_encoding(x, start_pos=start_pos)
