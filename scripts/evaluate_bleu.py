@@ -37,6 +37,13 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--max-sentences", type=int, default=0)
     parser.add_argument("--beam-size", type=int, default=None)
     parser.add_argument("--length-penalty", type=float, default=None)
+    parser.add_argument("--use-cache", action="store_true")
+    parser.add_argument(
+        "--batch-sentences",
+        type=int,
+        default=1,
+        help="Number of sentences decoded together; >1 uses batched beam search.",
+    )
     parser.add_argument("--device", type=str, default="cuda")
     return parser.parse_args()
 
@@ -93,6 +100,8 @@ def main() -> None:
         max_len_delta=int(decoding["max_len_delta"]),
         max_len_cap=int(decoding["max_len_cap"]),
         max_sentences=args.max_sentences if args.max_sentences > 0 else None,
+        use_cache=args.use_cache,
+        batch_sentences=args.batch_sentences,
     )
 
     output_dir = Path(args.output)
