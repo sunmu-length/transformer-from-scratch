@@ -1,0 +1,10 @@
+system,recipe,seed,valid_bleu,test_bleu,chrf
+transformer,paper,13,9.2975,7.5134,29.5942
+transformer,paper,42,37.1798,31.6617,56.6017
+transformer,paper,2024,18.3452,15.6570,39.5971
+transformer,stable,13,38.9931,32.3277,57.2546
+transformer,stable,42,39.3225,32.2967,56.9930
+transformer,stable,2024,38.5937,32.1285,56.9324
+gru,paper,13,33.1984,27.6458,53.7203
+gru,paper,42,32.1059,26.8057,53.2817
+gru,paper,2024,32.2868,26.9542,53.4066
