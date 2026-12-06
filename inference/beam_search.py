@@ -1,4 +1,4 @@
-# Author: [SunMuzihang] | Student ID: [2260031490]
+# Author: [HanShilin] | Student ID: [2260031599]
 
 """Shared beam search for Transformer and GRU adapters."""
 

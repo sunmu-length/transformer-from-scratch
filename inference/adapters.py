@@ -1,4 +1,4 @@
-# Author: [SunMuzihang] | Student ID: [2260031490]
+# Author: [HanShilin] | Student ID: [2260031599]
 
 """Adapters exposing a common next-token interface for beam search."""
 
