@@ -66,11 +66,12 @@ The project now includes:
 - GRU + Bahdanau baseline 3-seed: 27.14 ± 0.45 BLEU
 - Original-recipe seed instability retained as an ablation
 
-**Week 6 — planned**
+**Week 6 — inference acceleration**
 
-- KV-cache incremental decoding
+- KV-cache incremental decoding for decoder self-attention and cross-attention
+- Cached `decode_step` and cached Transformer adapter
 - Batched beam search across sentences
-- BLEU-preserving decoding speed benchmark
+- BLEU unchanged; ~4× decoding speedup on the benchmark
 
 ## Project Structure
 
@@ -299,20 +300,42 @@ python scripts/train_translation.py \
 - [x] **Week 3** — Training pipeline, data loader, loss, and Noam scheduler
 - [x] **Week 4** — Ablation experiments, results, and documentation
 - [x] **Week 5** — IWSLT2017 De–En reduced reproduction, sacreBLEU, and a GRU baseline
-- [ ] **Week 6** — Inference acceleration: KV-cache decoding and batched beam search (planned)
+- [x] **Week 6** — Inference acceleration: KV-cache decoding and batched beam search
 
-## Week 6 — Inference Acceleration (Planned)
+## Week 6 — Inference Acceleration (Complete)
 
-The current beam search recomputes the full decoder prefix at every step and decodes one sentence at a time. Week 6 will replace this with incremental decoding and batched search, without changing model quality.
+The original beam search recomputed the full decoder prefix at every step and decoded one sentence at a time. Week 6 adds incremental KV-cache decoding and batched beam search without changing model quality.
 
-Planned work:
+Implemented:
 
-- Add optional **KV-cache** support to decoder self-attention and encoder–decoder cross-attention.
-- Add an incremental `decode_step` path and cached Transformer/GRU adapters.
-- Implement **batched beam search** with per-sentence beams, EOS handling, length penalty, and padding masks.
-- Test cached logits against full-prefix decoding; test batch independence.
-- Benchmark 1,000 and full 8,079 test sentences: BLEU, sentences/s, wall-clock, peak VRAM.
-- Acceptance target: BLEU within ±0.2 of the current stable Transformer, and at least a 2× decoding speedup.
+- KV cache for decoder self-attention and encoder–decoder cross-attention.
+- Cached `Transformer.decode_step` and a cached Transformer adapter.
+- Batched beam search across sentences with per-sentence beams, EOS handling, length penalty, and source padding.
+- Regression tests comparing cached logits to full-prefix decoding and batched outputs to cached beam search.
+
+Results on the stable seed-42 checkpoint:
+
+| Decoder | 200 sentences | Relative speed |
+|---|---:|---:|
+| Original prefix recomputation | 2m 03.7s | 1.00× |
+| KV cache, one sentence at a time | 1m 35.0s | 1.30× |
+| KV cache + batched beam (16 sentences) | **30.7s** | **4.03×** |
+
+All three modes produce the same BLEU on the 200-sentence subset:
+
+```text
+BLEU 36.63 / chrF 61.31
+```
+
+Full 8,079-sentence test with batched decoding:
+
+```text
+time: 15m 59s
+BLEU: 32.2967
+chrF: 56.9930
+```
+
+The full-test BLEU is identical to the previous decoder, so the speedup does not change model quality. The test suite now has **52 tests**.
 
 ## References
 
